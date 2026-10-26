@@ -7,7 +7,7 @@ const META_CURRENCY = "CHF";
 const META_DEFAULT_VALUE = 34;
 
 const HEADING_STYLE: React.CSSProperties = {
-  fontFamily: '"Space Grotesk", Inter, ui-sans-serif, system-ui, sans-serif',
+  fontFamily: '"Space Grotesk", ui-sans-serif, system-ui, sans-serif',
   fontWeight: 700,
   letterSpacing: "-0.03em",
 };
@@ -66,9 +66,8 @@ function SectionTitle({
 }) {
   return (
     <div className={centered ? "text-center" : ""}>
-      <div className="text-sm uppercase tracking-[0.28em] text-[#1FE4D6]">{eyebrow}</div>
       <h2
-        className="mt-4 text-[2rem] leading-[1] text-[#D9D9D9] sm:text-[2.8rem]"
+        className="text-[2rem] leading-[1] text-[#D9D9D9] sm:text-[2.8rem]"
         style={HEADING_STYLE}
       >
         {title}
@@ -85,7 +84,7 @@ function SectionTitle({
 function Card({ children, className = "" }: { children: React.ReactNode; className?: string }) {
   return (
     <div
-      className={`rounded-[28px] border border-[#D9D9D9]/10 bg-[#D9D9D9]/[0.04] shadow-[0_10px_50px_rgba(0,0,0,0.22)] ${className}`}
+      className={`rounded-[28px] bg-[#D9D9D9]/[0.06] ${className}`}
     >
       {children}
     </div>
@@ -164,16 +163,16 @@ function LegalModal({
         aria-labelledby={titleId}
         tabIndex={-1}
         onMouseDown={(e) => e.stopPropagation()}
-        className="max-h-[85vh] w-full max-w-2xl overflow-hidden rounded-[28px] border border-white/10 bg-[#0A0A0A] shadow-[0_24px_100px_rgba(0,0,0,0.45)]"
+        className="max-h-[85vh] w-full max-w-2xl overflow-hidden rounded-[28px] bg-[#0A0A0A]"
       >
-        <div className="flex items-center justify-between border-b border-white/10 px-5 py-4">
-          <div id={titleId} className="text-sm uppercase tracking-[0.24em] text-[#1FE4D6]" style={HEADING_STYLE}>
+        <div className="flex items-center justify-between px-5 py-4">
+          <div id={titleId} className="text-sm text-[#1FE4D6]" style={HEADING_STYLE}>
             {title}
           </div>
           <button
             type="button"
             onClick={onClose}
-            className="rounded-full border border-white/10 bg-white/5 p-2 text-[#D9D9D9]"
+            className="rounded-full bg-white/5 p-2 text-[#D9D9D9]"
             aria-label={closeLabel}
           >
             <X size={16} />
@@ -181,8 +180,8 @@ function LegalModal({
         </div>
         <div className="max-h-[calc(85vh-72px)] overflow-y-auto px-5 py-5">
           <pre
-            className="whitespace-pre-wrap text-sm leading-7 text-[#D9D9D9]/75"
-            style={{ fontFamily: "Inter, ui-sans-serif, system-ui, sans-serif" }}
+            className="whitespace-pre-wrap text-base leading-7 text-[#D9D9D9]/75"
+            style={{ fontFamily: '"Space Grotesk", ui-sans-serif, system-ui, sans-serif' }}
           >
             {content}
           </pre>
@@ -206,8 +205,8 @@ function FaqItem({
 
   return (
     <div>
-      <div className="mb-2 text-[10px] uppercase tracking-[0.24em] text-[#1FE4D6]">{category}</div>
-      <div className="rounded-[22px] border border-[#D9D9D9]/10 bg-[#D9D9D9]/[0.03]">
+      <div className="mb-2 text-[13px] text-[#1FE4D6]">{category}</div>
+      <div className="rounded-[22px] bg-[#D9D9D9]/[0.03]">
         <button
           type="button"
           onClick={() => setOpen((v) => !v)}
@@ -218,11 +217,11 @@ function FaqItem({
           <div className="text-base text-[#D9D9D9]" style={HEADING_STYLE}>
             {question}
           </div>
-          <div className="flex h-8 w-8 items-center justify-center rounded-full border border-[#D9D9D9]/10 bg-black/30 text-[#D9D9D9]">
+          <div className="flex h-8 w-8 items-center justify-center rounded-full bg-black/30 text-[#D9D9D9]">
             {open ? "−" : "+"}
           </div>
         </button>
-        {open ? <p id={panelId} className="px-5 pb-5 text-sm leading-7 text-[#D9D9D9]/72">{answer}</p> : null}
+        {open ? <p id={panelId} className="px-5 pb-5 text-base leading-7 text-[#D9D9D9]/72">{answer}</p> : null}
       </div>
     </div>
   );
@@ -251,7 +250,7 @@ function Lines({ lines }: { lines: string[] }) {
 
 function SubPageBreadcrumb({ lang, t, title }: { lang: Lang; t: Content; title: string }) {
   return (
-    <nav aria-label="Breadcrumb" className="text-[11px] uppercase tracking-[0.2em] text-[#D9D9D9]/50">
+    <nav aria-label="Breadcrumb" className="text-[13px] text-[#D9D9D9]/50">
       <a href={pathFor(lang, "home")} className="hover:text-[#1FE4D6]">
         Gravity Club
       </a>
@@ -267,7 +266,7 @@ function SubPageBreadcrumb({ lang, t, title }: { lang: Lang; t: Content; title: 
 
 function BulletList({ items }: { items: string[] }) {
   return (
-    <ul className="mt-5 space-y-3 text-[15px] leading-7 text-[#D9D9D9]/75">
+    <ul className="mt-5 space-y-3 text-base leading-7 text-[#D9D9D9]/75">
       {items.map((item) => (
         <li key={item} className="flex gap-3">
           <span className="mt-[11px] h-1.5 w-1.5 shrink-0 rounded-full bg-[#1FE4D6]" />
@@ -305,7 +304,7 @@ function ClassPageView({
       <SubPageBreadcrumb lang={lang} t={t} title={c.h1} />
       <div className="mt-8">
         <div className="flex flex-col justify-center">
-          <div className="text-sm uppercase tracking-[0.28em] text-[#1FE4D6]">{c.eyebrow} · {c.trainer}</div>
+          <div className="text-base text-[#1FE4D6]">{c.trainer}</div>
           <h1 className="mt-4 text-[2.4rem] leading-[1] text-[#D9D9D9] sm:text-[3.4rem]" style={HEADING_STYLE}>
             {c.h1}
           </h1>
@@ -314,7 +313,7 @@ function ClassPageView({
             <a
               href={bookHref}
               onClick={handleBook}
-              className="gc-cta-pulse inline-flex rounded-full bg-[#1FE4D6] px-7 py-3 text-sm font-semibold text-black shadow-[0_0_24px_rgba(31,228,214,0.35)]"
+              className="gc-cta-pulse inline-flex rounded-full bg-[#1FE4D6] px-7 py-3 text-sm font-semibold text-black"
             >
               {c.bookCta}
             </a>
@@ -337,11 +336,11 @@ function ClassPageView({
         </Card>
       </div>
 
-      <Card className="mt-6 border-[#1FE4D6]/30 bg-[linear-gradient(180deg,rgba(31,228,214,0.14),rgba(217,217,217,0.04))] p-8">
+      <Card className="mt-6 bg-[#1FE4D6]/[0.10] p-8">
         <h2 className="text-2xl text-[#D9D9D9]" style={HEADING_STYLE}>
           {c.bookTitle}
         </h2>
-        <p className="mt-4 max-w-2xl text-[15px] leading-7 text-[#D9D9D9]/75">{c.bookCopy}</p>
+        <p className="mt-4 max-w-2xl text-base leading-7 text-[#D9D9D9]/75">{c.bookCopy}</p>
         <div className="mt-6">
           <a
             href={bookHref}
@@ -369,7 +368,7 @@ const MAPS_EMBED_URL = `https://www.google.com/maps?q=${encodeURIComponent(MAPS_
 function MapEmbed({ t }: { t: Content }) {
   const [show, setShow] = useState(false);
   return (
-    <div className="overflow-hidden rounded-[28px] border border-white/10 bg-white/[0.03]">
+    <div className="overflow-hidden rounded-[28px] bg-white/[0.03]">
       <div className="relative h-[320px] w-full sm:h-[400px]">
         {show ? (
           <iframe
@@ -392,11 +391,11 @@ function MapEmbed({ t }: { t: Content }) {
             >
               {t.ui.mapLoad}
             </button>
-            <p className="max-w-md text-xs leading-5 text-[#D9D9D9]/55">{t.ui.mapPrivacy}</p>
+            <p className="max-w-md text-[13px] leading-5 text-[#D9D9D9]/55">{t.ui.mapPrivacy}</p>
           </div>
         )}
       </div>
-      <div className="border-t border-white/10 px-5 py-3 text-sm">
+      <div className="px-5 py-3 text-sm">
         <a href={MAPS_OPEN_URL} target="_blank" rel="noopener" className="text-[#1FE4D6] underline-offset-4 hover:underline">
           {t.ui.mapOpen} →
         </a>
@@ -418,7 +417,7 @@ function LocationPageView({ lang, t, onBook }: { lang: Lang; t: Content; onBook:
 
   return (
     <section className="mx-auto max-w-6xl px-4 py-14 sm:px-6 sm:py-20 lg:px-10 lg:py-24">
-      <nav aria-label="Breadcrumb" className="text-[11px] uppercase tracking-[0.2em] text-[#D9D9D9]/50">
+      <nav aria-label="Breadcrumb" className="text-[13px] text-[#D9D9D9]/50">
         <a href={pathFor(lang, "home")} className="hover:text-[#1FE4D6]">
           Gravity Club
         </a>
@@ -427,8 +426,7 @@ function LocationPageView({ lang, t, onBook }: { lang: Lang; t: Content; onBook:
       </nav>
       <div className="mt-8 grid gap-10 lg:grid-cols-[1.1fr_0.9fr] lg:gap-14">
         <div className="flex flex-col justify-center">
-          <div className="text-sm uppercase tracking-[0.28em] text-[#1FE4D6]">{c.eyebrow}</div>
-          <h1 className="mt-4 text-[2.4rem] leading-[1] text-[#D9D9D9] sm:text-[3.4rem]" style={HEADING_STYLE}>
+                    <h1 className="mt-4 text-[2.4rem] leading-[1] text-[#D9D9D9] sm:text-[3.4rem]" style={HEADING_STYLE}>
             {c.h1}
           </h1>
           <p className="mt-5 max-w-xl text-[17px] leading-8 text-[#D9D9D9]/75">{c.intro}</p>
@@ -439,7 +437,7 @@ function LocationPageView({ lang, t, onBook }: { lang: Lang; t: Content; onBook:
           width={2000}
           height={1500}
           fetchPriority="high"
-          className="w-full rounded-[28px] border border-white/10 object-cover"
+          className="w-full rounded-[28px] object-cover"
         />
       </div>
 
@@ -465,16 +463,16 @@ function LocationPageView({ lang, t, onBook }: { lang: Lang; t: Content; onBook:
           width={1360}
           height={907}
           loading="lazy"
-          className="h-full min-h-[240px] w-full rounded-[28px] border border-white/10 object-cover"
+          className="h-full min-h-[240px] w-full rounded-[28px] object-cover"
         />
         <MapEmbed t={t} />
       </div>
 
-      <Card className="mt-6 border-[#1FE4D6]/30 bg-[linear-gradient(180deg,rgba(31,228,214,0.14),rgba(217,217,217,0.04))] p-8">
+      <Card className="mt-6 bg-[#1FE4D6]/[0.10] p-8">
         <h2 className="text-2xl text-[#D9D9D9]" style={HEADING_STYLE}>
           {c.ctaTitle}
         </h2>
-        <p className="mt-4 max-w-2xl text-[15px] leading-7 text-[#D9D9D9]/75">{c.ctaCopy}</p>
+        <p className="mt-4 max-w-2xl text-base leading-7 text-[#D9D9D9]/75">{c.ctaCopy}</p>
         <div className="mt-6 flex flex-wrap gap-4">
           <a
             href={bookHref}
@@ -485,13 +483,13 @@ function LocationPageView({ lang, t, onBook }: { lang: Lang; t: Content; onBook:
           </a>
           <a
             href={pathFor(lang, "hiit")}
-            className="inline-flex rounded-full border border-white/10 bg-white/5 px-7 py-3 text-sm text-[#D9D9D9]"
+            className="inline-flex rounded-full bg-white/5 px-7 py-3 text-sm text-[#D9D9D9]"
           >
             {t.classes.items[0].title}
           </a>
           <a
             href={pathFor(lang, "powerjump")}
-            className="inline-flex rounded-full border border-white/10 bg-white/5 px-7 py-3 text-sm text-[#D9D9D9]"
+            className="inline-flex rounded-full bg-white/5 px-7 py-3 text-sm text-[#D9D9D9]"
           >
             {t.classes.items[1].title}
           </a>
@@ -610,18 +608,12 @@ export default function GravityClubWebsitePreview({ lang, page }: { lang: Lang; 
     });
 
     const link1 = document.createElement("link");
-    link1.href = "https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@700&display=swap";
+    link1.href = "https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&display=swap";
     link1.rel = "stylesheet";
     document.head.appendChild(link1);
 
-    const link2 = document.createElement("link");
-    link2.href = "https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;700&display=swap";
-    link2.rel = "stylesheet";
-    document.head.appendChild(link2);
-
     return () => {
       if (document.head.contains(link1)) document.head.removeChild(link1);
-      if (document.head.contains(link2)) document.head.removeChild(link2);
     };
   }, [lang, page]);
 
@@ -936,13 +928,11 @@ export default function GravityClubWebsitePreview({ lang, page }: { lang: Lang; 
   return (
     <div
       className="min-h-screen bg-[#0A0A0A] text-[#D9D9D9]"
-      style={{ fontFamily: "Inter, ui-sans-serif, system-ui, sans-serif" }}
+      style={{ fontFamily: '"Space Grotesk", ui-sans-serif, system-ui, sans-serif' }}
     >
       {legalModal ? <LegalModal title={legalTitle} content={legalContent} closeLabel={t.legal.closeLabel} onClose={() => setLegalModal(null)} /> : null}
 
-      <div className="pointer-events-none fixed inset-0 bg-[radial-gradient(circle_at_top,_rgba(31,228,214,0.16),_transparent_32%)]" />
-
-      <header className="fixed inset-x-0 top-0 z-50 border-b border-white/10 bg-[#0A0A0A]/90 backdrop-blur-2xl">
+      <header className="fixed inset-x-0 top-0 z-50 bg-[#0A0A0A]">
         <div className="mx-auto flex max-w-6xl items-center justify-between px-4 py-3 sm:px-6 lg:px-10">
           <a href={pathFor(lang, "home")} className="flex items-center" aria-label="Gravity Club">
   <img src="/logo.png" alt="Gravity Club logo" width={2504} height={1138} className="h-16 sm:h-20 w-auto" />
@@ -989,7 +979,7 @@ export default function GravityClubWebsitePreview({ lang, page }: { lang: Lang; 
   goToBooking();
 }, 200);
   }}
-  className="gc-cta-pulse rounded-full bg-[#1FE4D6] px-5 py-2 text-sm font-semibold text-black shadow-[0_0_24px_rgba(31,228,214,0.25)]"
+  className="gc-cta-pulse rounded-full bg-[#1FE4D6] px-5 py-2 text-sm font-semibold text-black"
 >
   {isLive ? t.ui.bookNow : t.ui.secureSpot}
 </button>
@@ -997,7 +987,7 @@ export default function GravityClubWebsitePreview({ lang, page }: { lang: Lang; 
 <button
   type="button"
   onClick={() => setMobileMenuOpen((v) => !v)}
-  className="flex h-10 w-10 items-center justify-center rounded-full border border-white/10 bg-white/5 md:hidden"
+  className="flex h-10 w-10 items-center justify-center rounded-full bg-white/5 md:hidden"
   aria-label={t.ui.toggleMenu}
   aria-expanded={mobileMenuOpen}
   aria-controls="mobile-navigation"
@@ -1008,7 +998,7 @@ export default function GravityClubWebsitePreview({ lang, page }: { lang: Lang; 
         </div>
 
         {mobileMenuOpen ? (
-          <div id="mobile-navigation" className="border-t border-white/10 bg-[#0A0A0A]/96 px-4 py-4 md:hidden">
+          <div id="mobile-navigation" className="bg-[#0A0A0A]/96 px-4 py-4 md:hidden">
             <div className="flex flex-col gap-2">
               {t.nav.map(([id, label]) =>
                 page === "home" ? (
@@ -1038,7 +1028,7 @@ export default function GravityClubWebsitePreview({ lang, page }: { lang: Lang; 
       <main className="pt-[72px] sm:pt-[78px]">
         {page === "home" ? (
         <>
-        <section className="relative overflow-hidden border-b border-white/10">
+        <section className="relative overflow-hidden">
           <div className="absolute inset-0">
             <img src="/hero-bg.jpg" alt={t.hero.heroAlt} width={2000} height={1500} fetchPriority="high" className="h-full w-full object-cover object-[50%_40%] opacity-35" />
             <div className="absolute inset-0 bg-gradient-to-b from-black/10 via-black/55 to-[#0A0A0A]" />
@@ -1046,22 +1036,15 @@ export default function GravityClubWebsitePreview({ lang, page }: { lang: Lang; 
 
           <div className="relative mx-auto grid max-w-6xl gap-6 px-4 pb-12 pt-6 sm:px-6 sm:pb-16 sm:pt-8 lg:grid-cols-[1.08fr_0.92fr] lg:gap-16 lg:px-10 lg:pb-28 lg:pt-20">
             <div className="flex flex-col justify-center">
-              <div className="inline-flex w-fit items-center gap-2 rounded-full border border-[#1FE4D6]/40 bg-[#1FE4D6]/10 px-3 py-1 text-[10px] uppercase tracking-[0.24em] text-[#1FE4D6] sm:hidden">
-                {t.ui.mobileBadge}
-              </div>
 
-            <h1 className="mt-5 text-[2.4rem] leading-[0.9] text-[#D9D9D9] sm:text-[4.2rem] lg:text-[6.2rem]" style={HEADING_STYLE}>
+            <h1 className="text-[2.6rem] leading-[0.92] text-[#D9D9D9] sm:text-[4.2rem] lg:text-[6.2rem]" style={HEADING_STYLE}>
   <Lines lines={t.hero.h1} />
 </h1>
-              <div className="mt-3 text-[2.2rem] leading-[0.98] text-[#1FE4D6] sm:text-[3rem] lg:text-[5rem]" style={HEADING_STYLE}>
-  {t.hero.sub[0]}
-  <br />
-  <span className="whitespace-nowrap">{t.hero.sub[1]}</span>
-  <br />
-  <span className="whitespace-nowrap">{t.hero.sub[2]}</span>
-</div>
+              <p className="mt-6 max-w-xl text-[1.5rem] leading-[1.15] text-[#1FE4D6] sm:text-[1.9rem] lg:text-[2.2rem]" style={HEADING_STYLE}>
+  {t.hero.sub.join(" ")}
+</p>
 
-              <p className="mt-4 max-w-xl text-[15px] leading-7 text-[#D9D9D9]/70 sm:mt-5 sm:max-w-2xl sm:text-[18px] sm:leading-8">
+              <p className="mt-4 max-w-xl text-base leading-7 text-[#D9D9D9]/70 sm:mt-5 sm:max-w-2xl sm:text-[18px] sm:leading-8">
                 {t.hero.copy}
               </p>
 
@@ -1082,47 +1065,43 @@ export default function GravityClubWebsitePreview({ lang, page }: { lang: Lang; 
   scrollToSection("booking");
 }, 200);
 }}
-                  className={`gc-cta-pulse w-full rounded-full bg-[#1FE4D6] px-7 py-3 text-sm font-semibold text-black shadow-[0_0_24px_rgba(31,228,214,0.35)] sm:w-auto`}
+                  className={`gc-cta-pulse w-full rounded-full bg-[#1FE4D6] px-7 py-3 text-sm font-semibold text-black sm:w-auto`}
                 >
                   {isLive ? t.ui.bookNow : t.ui.secureSpot}
                 </button>
                 <button
                   type="button"
                   onClick={() => scrollToSection("pricing")}
-                  className="hidden rounded-full border border-white/10 bg-white/5 px-7 py-3 text-sm text-[#D9D9D9] sm:inline-flex"
+                  className="hidden rounded-full bg-white/5 px-7 py-3 text-sm text-[#D9D9D9] sm:inline-flex"
                   style={HEADING_STYLE}
                 >
                   {t.ui.seePricing}
                 </button>
               </div>
 
-              <div className="mt-4 text-[11px] uppercase tracking-[0.22em] text-[#1FE4D6]/75 sm:hidden">
-                {lang === "de" ? "50 Minuten · 20 Plätze · Runde zwei" : "50 minutes · 20 spots · Round Two"}
-              </div>
-
-              <div className="mt-8 w-full max-w-xl rounded-[24px] border border-[#1FE4D6]/20 bg-white/[0.04] p-4 backdrop-blur-xl sm:mt-8 sm:rounded-[28px] sm:p-5">
+              <div className="mt-8 w-full max-w-xl rounded-[24px] bg-white/[0.04] p-4 sm:mt-8 sm:rounded-[28px] sm:p-5">
                 {isLive ? (
                   <div className="text-center">
-                    <div className="text-[11px] uppercase tracking-[0.24em] text-[#D9D9D9]/55">{t.ui.liveStatusLabel}</div>
+                    <div className="text-[13px] text-[#D9D9D9]/55">{t.ui.liveStatusLabel}</div>
                     <div className="mt-3 text-2xl text-[#1FE4D6] sm:mt-4 sm:text-3xl" style={HEADING_STYLE}>
                       {t.ui.live}
                     </div>
                   </div>
                 ) : (
                   <>
-                    <div className="text-[10px] uppercase tracking-[0.18em] text-[#D9D9D9]/55 sm:text-[11px] sm:tracking-[0.24em]">
+                    <div className="text-[13px] text-[#D9D9D9]/55 sm:text-[13px] sm:tracking-[0.24em]">
                       {t.ui.countdownLabel}
                     </div>
                     <div className="mt-3 grid grid-cols-4 gap-2 sm:mt-4 sm:gap-3">
                       {Object.entries(timeLeft).map(([label, value]) => (
                         <div
                           key={label}
-                          className="rounded-2xl border border-white/10 bg-black/30 px-2 py-3 text-center sm:px-3 sm:py-4"
+                          className="rounded-2xl bg-black/30 px-2 py-3 text-center sm:px-3 sm:py-4"
                         >
                           <div className="text-xl text-[#1FE4D6] sm:text-3xl" style={HEADING_STYLE}>
                             {value}
                           </div>
-                          <div className="mt-1 text-[9px] uppercase tracking-[0.18em] text-[#D9D9D9]/50 sm:text-[10px] sm:tracking-[0.22em]">
+                          <div className="mt-1 text-[13px] text-[#D9D9D9]/50 sm:text-[13px] sm:tracking-[0.22em]">
                             {t.ui.countdownUnits[label as keyof typeof t.ui.countdownUnits]}
                           </div>
                         </div>
@@ -1136,7 +1115,7 @@ export default function GravityClubWebsitePreview({ lang, page }: { lang: Lang; 
           </div>
         </section>
 
-        <section id="concept" className="border-y border-white/10 bg-white/[0.02]">
+        <section id="concept" className="bg-white/[0.02]">
   <div className="mx-auto grid max-w-6xl gap-8 px-4 py-14 sm:px-6 sm:py-20 lg:grid-cols-[0.9fr_1.1fr] lg:gap-12 lg:px-10 lg:py-28">
     <SectionTitle eyebrow={t.concept.eyebrow} title={<Lines lines={t.concept.title} />} />
    <div className="max-w-[680px] text-[17px] leading-relaxed text-[#D9D9D9]/80">
@@ -1178,22 +1157,22 @@ onClick={() => {
                 className="block h-full rounded-[28px] cursor-pointer focus:outline-none focus-visible:ring-2 focus-visible:ring-[#1FE4D6] focus-visible:ring-offset-2 focus-visible:ring-offset-[#0A0A0A]"
                 aria-label={`${item.title}: ${t.ui.book}`}
               >
-                <Card className="h-full p-8 transition-all duration-300 hover:-translate-y-1 hover:border-[#1FE4D6]/30 hover:bg-[#D9D9D9]/[0.06] hover:shadow-[0_18px_60px_rgba(31,228,214,0.10)] active:scale-[0.98] active:bg-[#D9D9D9]/[0.08] cursor-pointer">
+                <Card className="h-full p-8 transition-[transform,background-color] duration-200 hover:-translate-y-1 hover:bg-[#D9D9D9]/[0.06] active:scale-[0.98] active:bg-[#D9D9D9]/[0.08] cursor-pointer">
                   <div className="grid h-full grid-rows-[56px_1fr]">
                     <div className="flex items-start justify-between gap-3">
                       <h3 className="min-h-[48px] text-xl leading-tight text-[#D9D9D9]" style={HEADING_STYLE}>
                         {item.title}
                       </h3>
-                      <span className="self-start whitespace-nowrap rounded-full bg-white/5 px-3 py-1 text-xs uppercase tracking-[0.2em] text-[#D9D9D9]/55">
+                      <span className="self-start whitespace-nowrap rounded-full bg-white/5 px-3 py-1 text-[13px] text-[#D9D9D9]/55">
                         {item.time}
                       </span>
                     </div>
 
                     <div className="mt-6">
-                      <p className="text-[15px] leading-7 text-[#D9D9D9]/68">
+                      <p className="text-base leading-7 text-[#D9D9D9]/68">
                         {item.copy}
                       </p>
-                      <div className="mt-4 flex items-center gap-5 text-[10px] uppercase tracking-[0.2em] text-[#D9D9D9]/35">
+                      <div className="mt-4 flex items-center gap-5 text-[13px] text-[#D9D9D9]/35">
                         <span>{t.ui.book}</span>
                         <a
                           href={pathFor(lang, item.id)}
@@ -1212,14 +1191,14 @@ onClick={() => {
         </section>
 
         <section id="booking" className="mx-auto max-w-6xl px-4 py-14 sm:px-6 sm:py-20 lg:px-10 lg:py-28">
-          <div className="grid gap-6 rounded-[32px] border border-white/10 bg-white/[0.04] p-5 shadow-[0_18px_80px_rgba(0,0,0,0.22)] sm:p-8 lg:grid-cols-[1fr_0.9fr] lg:gap-8 lg:p-12">
+          <div className="grid gap-6 rounded-[32px] bg-white/[0.04] p-5 sm:p-8 lg:grid-cols-[1fr_0.9fr] lg:gap-8 lg:p-12">
             <div>
               <SectionTitle eyebrow={t.booking.eyebrow} title={<Lines lines={t.booking.title} />} />
               <div className="mt-5 flex flex-wrap items-center gap-3">
-                <div className="rounded-full border border-[#1FE4D6]/30 bg-[#1FE4D6]/10 px-3 py-1 text-[11px] uppercase tracking-[0.24em] text-[#1FE4D6]">
+                <div className="rounded-full bg-[#1FE4D6]/10 px-3 py-1 text-[13px] text-[#1FE4D6]">
                   {t.booking.spots}
                 </div>
-                <div className="rounded-full border border-white/10 bg-white/[0.04] px-3 py-1 text-[11px] uppercase tracking-[0.24em] text-[#D9D9D9]/55">
+                <div className="rounded-full bg-white/[0.04] px-3 py-1 text-[13px] text-[#D9D9D9]/55">
                   {t.booking.cancelWindow}
                 </div>
               </div>
@@ -1229,12 +1208,12 @@ onClick={() => {
             </div>
 
             <Card className="bg-black/30 p-4 sm:p-6">
-              <div className="rounded-[28px] border border-white/10 bg-[linear-gradient(180deg,rgba(31,228,214,0.10),rgba(217,217,217,0.03))] p-6">
-                <div className="text-xs uppercase tracking-[0.24em] text-[#D9D9D9]/50">{t.booking.partner}</div>
+              <div className="rounded-[28px] bg-[#1FE4D6]/[0.10] p-6">
+                <div className="text-[13px] text-[#D9D9D9]/50">{t.booking.partner}</div>
                 <div className="mt-3 text-3xl text-[#1FE4D6]" style={HEADING_STYLE}>
                   Eversports
                 </div>
-                <p className="mt-4 text-sm leading-7 text-[#D9D9D9]/68">
+                <p className="mt-4 text-base leading-7 text-[#D9D9D9]/68">
                   {t.booking.partnerCopy}
                 </p>
        <div
@@ -1297,17 +1276,17 @@ onKeyDown={(e) => {
           <Card
   className={`h-full p-8 ${
     item.highlight
-      ? "border-[#1FE4D6]/30 bg-[linear-gradient(180deg,rgba(31,228,214,0.18),rgba(217,217,217,0.04))] sm:scale-[1.03]"
+      ? "border-[#1FE4D6]/30 bg-[#1FE4D6]/[0.10] sm:scale-[1.03]"
       : ""
   }`}
 >
                   <div className="grid h-full grid-rows-[36px_auto_1fr]">
                     <div className="flex items-start justify-between gap-3">
-                     <div className="inline-flex items-center rounded-full border border-[#1FE4D6]/30 bg-[#1FE4D6]/10 px-3 py-1 text-[11px] uppercase tracking-[0.2em] text-[#1FE4D6]">
+                     <div className="inline-flex items-center rounded-full bg-[#1FE4D6]/10 px-3 py-1 text-[13px] text-[#1FE4D6]">
   {item.name}
 </div>
                     {item.badge ? (
-                      <div className="inline-flex items-center rounded-full bg-[#1FE4D6] px-3 py-1 text-[11px] font-semibold uppercase tracking-[0.2em] text-black">
+                      <div className="inline-flex items-center rounded-full bg-[#1FE4D6] px-3 py-1 text-[13px] font-semibold text-black">
                         {item.badge}
                       </div>
                     ) : null}
@@ -1322,8 +1301,8 @@ onKeyDown={(e) => {
                       </div>
                     </div>
 
-                    <p className="mt-6 text-sm leading-7 text-[#D9D9D9]/60">{item.note}</p>
-                    <div className="mt-4 text-[10px] uppercase tracking-[0.2em] text-[#D9D9D9]/35">
+                    <p className="mt-6 text-base leading-7 text-[#D9D9D9]/60">{item.note}</p>
+                    <div className="mt-4 text-[13px] text-[#D9D9D9]/35">
                       {t.ui.choose}
                     </div>
                   </div>
@@ -1333,12 +1312,12 @@ onKeyDown={(e) => {
           </div>
         </section>
 
-        <section id="locations" className="border-y border-white/10 bg-gradient-to-b from-[#1FE4D6]/[0.05] to-transparent">
+        <section id="locations" className="bg-[#1FE4D6]/[0.04]">
           <div className="mx-auto grid max-w-6xl gap-8 px-4 py-14 sm:px-6 sm:py-20 lg:grid-cols-[0.95fr_1.05fr] lg:gap-12 lg:px-10 lg:py-28">
             <SectionTitle eyebrow={t.location.eyebrow} title={<Lines lines={t.location.title} />} />
             <div className="grid gap-4 sm:grid-cols-2">
               {t.location.cards.map((text, i) => (
-                <Card key={text} className={`p-6 text-sm leading-7 text-[#D9D9D9]/68${i === 2 ? " sm:col-span-2" : ""}`}>
+                <Card key={text} className={`p-6 text-base leading-7 text-[#D9D9D9]/68${i === 2 ? " sm:col-span-2" : ""}`}>
                   {text}
                 </Card>
               ))}
@@ -1357,14 +1336,14 @@ onKeyDown={(e) => {
               width={1360}
               height={907}
               loading="lazy"
-              className="h-full min-h-[240px] w-full rounded-[28px] border border-white/10 object-cover"
+              className="h-full min-h-[240px] w-full rounded-[28px] object-cover"
             />
             <MapEmbed t={t} />
           </div>
         </section>
 
         <section id="partners" className="mx-auto max-w-6xl px-4 py-14 sm:px-6 sm:py-20 lg:px-10 lg:py-28">
-          <div className="grid gap-6 rounded-[32px] border border-white/10 bg-white/[0.04] p-5 shadow-[0_18px_80px_rgba(0,0,0,0.22)] sm:p-8 lg:grid-cols-[1fr_0.9fr] lg:gap-8 lg:p-12">
+          <div className="grid gap-6 rounded-[32px] bg-white/[0.04] p-5 sm:p-8 lg:grid-cols-[1fr_0.9fr] lg:gap-8 lg:p-12">
             <div>
               <SectionTitle
                 eyebrow={t.partners.eyebrow}
@@ -1423,7 +1402,7 @@ src="/PEAQ_Logo_white_Claim.png"
         </section>
 
         <section id="contact" className="mx-auto max-w-6xl px-4 pb-24 pt-14 sm:px-6 sm:pb-28 sm:pt-20 lg:px-10">
-          <div className="grid gap-8 rounded-[32px] border border-white/10 bg-[linear-gradient(180deg,rgba(31,228,214,0.12),rgba(217,217,217,0.04))] p-6 shadow-[0_24px_90px_rgba(0,0,0,0.26)] sm:p-10 lg:grid-cols-[1fr_0.9fr] lg:p-12">
+          <div className="grid gap-8 rounded-[32px] bg-[#1FE4D6]/[0.10] p-6 sm:p-10 lg:grid-cols-[1fr_0.9fr] lg:p-12">
             <div>
               <SectionTitle
                 eyebrow={t.contact.eyebrow}
@@ -1448,7 +1427,7 @@ src="/PEAQ_Logo_white_Claim.png"
                 />
               </div>
               <div className="grid gap-2">
-                <label htmlFor="contact-name" className="text-xs uppercase tracking-[0.18em] text-[#D9D9D9]/55">
+                <label htmlFor="contact-name" className="text-[13px] text-[#D9D9D9]/55">
                   {t.contact.nameLabel}
                 </label>
                 <input
@@ -1459,12 +1438,12 @@ src="/PEAQ_Logo_white_Claim.png"
                   onChange={(e) => setName(e.target.value)}
                   required
                   autoComplete="name"
-                  className="rounded-2xl border border-white/10 bg-black/40 px-4 py-3 text-sm outline-none placeholder:text-[#D9D9D9]/30"
+                  className="rounded-2xl bg-black/40 px-4 py-3 text-base outline-none placeholder:text-[#D9D9D9]/40 focus:ring-2 focus:ring-[#1FE4D6]"
                   placeholder={t.contact.namePlaceholder}
                 />
               </div>
               <div className="grid gap-2">
-                <label htmlFor="contact-email" className="text-xs uppercase tracking-[0.18em] text-[#D9D9D9]/55">
+                <label htmlFor="contact-email" className="text-[13px] text-[#D9D9D9]/55">
                   {t.contact.emailLabel}
                 </label>
                 <input
@@ -1475,12 +1454,12 @@ src="/PEAQ_Logo_white_Claim.png"
                   onChange={(e) => setEmail(e.target.value)}
                   required
                   autoComplete="email"
-                  className="rounded-2xl border border-white/10 bg-black/40 px-4 py-3 text-sm outline-none placeholder:text-[#D9D9D9]/30"
+                  className="rounded-2xl bg-black/40 px-4 py-3 text-base outline-none placeholder:text-[#D9D9D9]/40 focus:ring-2 focus:ring-[#1FE4D6]"
                   placeholder={t.contact.emailPlaceholder}
                 />
               </div>
               <div className="grid gap-2">
-                <label htmlFor="contact-message" className="text-xs uppercase tracking-[0.18em] text-[#D9D9D9]/55">
+                <label htmlFor="contact-message" className="text-[13px] text-[#D9D9D9]/55">
                   {t.contact.messageLabel}
                 </label>
                 <textarea
@@ -1489,7 +1468,7 @@ src="/PEAQ_Logo_white_Claim.png"
                   value={message}
                   onChange={(e) => setMessage(e.target.value)}
                   required
-                  className="rounded-2xl border border-white/10 bg-black/40 px-4 py-3 text-sm outline-none placeholder:text-[#D9D9D9]/30"
+                  className="rounded-2xl bg-black/40 px-4 py-3 text-base outline-none placeholder:text-[#D9D9D9]/40 focus:ring-2 focus:ring-[#1FE4D6]"
                   rows={5}
                   placeholder={t.contact.messagePlaceholder}
                 />
@@ -1497,7 +1476,7 @@ src="/PEAQ_Logo_white_Claim.png"
               <button
                 type="submit"
                 disabled={formSubmitting}
-                className="gc-cta-pulse rounded-full bg-[#1FE4D6] px-5 py-2 text-sm font-semibold text-black shadow-[0_0_24px_rgba(31,228,214,0.25)]"              
+                className="gc-cta-pulse rounded-full bg-[#1FE4D6] px-5 py-2 text-sm font-semibold text-black"              
                 >
                 {formSubmitting ? t.contact.sending : t.contact.submit}
               </button>
@@ -1516,27 +1495,22 @@ src="/PEAQ_Logo_white_Claim.png"
         )}
 
         {consentInitialized && trackingConsent === "unset" ? (
-          <div className="fixed inset-x-4 bottom-4 z-[95] max-w-xl rounded-[24px] border border-white/10 bg-[#0A0A0A]/95 p-4 shadow-[0_18px_70px_rgba(0,0,0,0.45)] backdrop-blur-2xl sm:left-6 sm:right-auto">
-            <div className="text-[11px] uppercase tracking-[0.24em] text-[#1FE4D6]" style={HEADING_STYLE}>
-              {t.consent.title}
-            </div>
-            <p className="mt-2 text-sm leading-6 text-[#D9D9D9]/72">
-              {t.consent.text}
+          <div className="fixed inset-x-3 bottom-3 z-[95] max-w-sm rounded-2xl bg-[#1A1A1A] p-4 sm:left-auto sm:right-4">
+            <p className="text-sm leading-5 text-[#D9D9D9]">
+              <span className="font-bold text-[#1FE4D6]">{t.consent.title}.</span> {t.consent.text}
             </p>
-            <div className="mt-4 flex flex-col gap-2 sm:flex-row">
+            <div className="mt-3 flex gap-2">
               <button
                 type="button"
                 onClick={acceptTracking}
-                className="rounded-full bg-[#1FE4D6] px-5 py-3 text-sm text-black"
-                style={HEADING_STYLE}
+                className="flex-1 rounded-full bg-[#1FE4D6] px-4 py-2 text-sm font-medium text-black transition-transform duration-150 active:scale-[0.97]"
               >
                 {t.consent.accept}
               </button>
               <button
                 type="button"
                 onClick={declineTracking}
-                className="rounded-full border border-white/10 bg-white/5 px-5 py-3 text-sm text-[#D9D9D9]"
-                style={HEADING_STYLE}
+                className="flex-1 rounded-full bg-[#D9D9D9]/15 px-4 py-2 text-sm font-medium text-[#D9D9D9] transition-transform duration-150 active:scale-[0.97]"
               >
                 {t.consent.decline}
               </button>
@@ -1545,8 +1519,8 @@ src="/PEAQ_Logo_white_Claim.png"
         ) : null}
       </main>
 
-      <footer className="border-t border-white/10 px-4 py-6 text-xs text-[#D9D9D9]/50 sm:px-6 lg:px-10">
-        <div className="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-x-6 gap-y-3 border-b border-white/5 pb-5">
+      <footer className="px-4 py-6 text-[13px] text-[#D9D9D9]/50 sm:px-6 lg:px-10">
+        <div className="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-x-6 gap-y-3 pb-5">
           <nav aria-label="Footer" className="flex flex-wrap gap-x-5 gap-y-2">
             <a href={pathFor(lang, "hiit")} className="hover:text-[#1FE4D6]">
               {t.classes.items[0].title}
@@ -1561,7 +1535,7 @@ src="/PEAQ_Logo_white_Claim.png"
               {t.ui.instagram}
             </a>
           </nav>
-          <a href={pathFor(otherLang, page)} hrefLang={otherLang} lang={otherLang} className="text-[11px] uppercase tracking-[0.14em] opacity-50 hover:text-[#1FE4D6] hover:opacity-100">
+          <a href={pathFor(otherLang, page)} hrefLang={otherLang} lang={otherLang} className="text-[13px] opacity-50 hover:text-[#1FE4D6] hover:opacity-100">
             {otherLang === "de" ? "Deutsch" : "English"}
           </a>
         </div>

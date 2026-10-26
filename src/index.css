@@ -12,37 +12,19 @@ body {
 }
 /* ===== Gravity Club Effects ===== */
 
-@keyframes gcPulse {
-  0% {
-    box-shadow: 0 0 0 0 rgba(31, 228, 214, 0.45);
-  }
-  70% {
-    box-shadow: 0 0 0 14px rgba(31, 228, 214, 0);
-  }
-  100% {
-    box-shadow: 0 0 0 0 rgba(31, 228, 214, 0);
-  }
-}
-
 /* CTA Buttons */
-.gc-cta-pulse {
-  transition: transform 180ms ease, box-shadow 180ms ease, filter 180ms ease;
+@media (prefers-reduced-motion: no-preference) {
+  .gc-cta-pulse {
+    transition: transform 160ms cubic-bezier(0.23, 1, 0.32, 1), filter 160ms ease-out;
+  }
 }
 
-.gc-cta-pulse:hover {
-  transform: translateY(-2px) scale(1.03) !important;
-  animation: gcPulse 1.25s infinite !important;
-  filter: brightness(1.08) !important;
-  box-shadow: 0 0 0 10px rgba(31, 228, 214, 0.18) !important;
+.gc-cta-pulse:active {
+  transform: scale(0.97);
 }
 
-/* Cards (Pricing + Classes) */
-.gc-card-hover {
-  transition: transform 220ms ease, border-color 220ms ease, box-shadow 220ms ease;
-}
-
-.gc-card-hover:hover {
-  transform: translateY(-6px);
-  border-color: rgba(31, 228, 214, 0.4);
-  box-shadow: 0 20px 60px rgba(31, 228, 214, 0.12);
+@media (hover: hover) and (pointer: fine) {
+  .gc-cta-pulse:hover {
+    filter: brightness(1.08);
+  }
 }
