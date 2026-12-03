@@ -1035,7 +1035,11 @@ export default function GravityClubWebsitePreview({ lang, page }: { lang: Lang; 
       <main className="pt-[88px] sm:pt-[104px]">
         {Date.now() < MOVE_DATE ? (
           <div className="bg-[#1FE4D6] px-4 py-2.5 text-center text-[13px] font-semibold leading-5 text-black sm:px-6">
-            {t.ui.moveNotice}
+            {t.ui.moveNotice.map((line) => (
+              <span key={line} className="block">
+                {line}
+              </span>
+            ))}
           </div>
         ) : null}
         {page === "home" ? (

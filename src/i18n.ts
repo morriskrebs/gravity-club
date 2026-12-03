@@ -90,7 +90,7 @@ export type Content = {
     mapPrivacy: string;
     mapOpen: string;
     instagram: string;
-    moveNotice: string;
+    moveNotice: string[];
   };
   hero: {
     h1: string[];
@@ -276,7 +276,7 @@ export const CONTENT: Record<Lang, Content> = {
       mapPrivacy: "The map is loaded from Google Maps. By showing it, data is transmitted to Google.",
       mapOpen: "Open in Google Maps",
       instagram: "Instagram",
-      moveNotice: "New from 6 January 2027: Seryberry Fitness, Wyssgasse 2. Until then, classes take place at Kanzlei Club, Kanzleistrasse 56.",
+      moveNotice: ["New from 6 January 2027: Seryberry Fitness, Wyssgasse 2.", "Until then, classes take place at Kanzlei Club, Kanzleistrasse 56."],
     },
     hero: {
       h1: ["Rebound.", "Sweat.", "Connect."],
@@ -578,7 +578,7 @@ Part of every session. Part of the experience.`,
       mapPrivacy: "Die Karte wird von Google Maps geladen. Beim Anzeigen werden Daten an Google übermittelt.",
       mapOpen: "In Google Maps öffnen",
       instagram: "Instagram",
-      moveNotice: "Neu ab 6. Januar 2027: Seryberry Fitness, Wyssgasse 2. Bis dahin finden die Klassen im Kanzlei Club, Kanzleistrasse 56 statt.",
+      moveNotice: ["Neu ab 6. Januar 2027: Seryberry Fitness, Wyssgasse 2.", "Bis dahin finden die Klassen im Kanzlei Club, Kanzleistrasse 56 statt."],
     },
     hero: {
       h1: ["Springen.", "Schwitzen.", "Verbinden."],
