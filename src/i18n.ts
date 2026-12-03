@@ -342,7 +342,7 @@ export const CONTENT: Record<Lang, Content> = {
         {
           name: "5 CLASS PACK",
           price: "CHF 150",
-          note: "5 classes, valid for 5 weeks. Save 11% compared to single credits.",
+          note: "Stay flexible. 5 classes to use whenever it suits you, valid for 5 weeks.",
           badge: "SAVE 11%",
           highlight: false,
           link: EVERSPORTS_PACK5,
@@ -640,7 +640,7 @@ Part of every session. Part of the experience.`,
         {
           name: "5 CLASS PACK",
           price: "CHF 150",
-          note: "5 Klassen, 5 Wochen gültig. Spare 11% gegenüber Single Credits.",
+          note: "Bleib flexibel. 5 Klassen, die du einlöst, wann es dir passt, 5 Wochen gültig.",
           badge: "SPARE 11%",
           highlight: false,
           link: EVERSPORTS_PACK5,
