@@ -1229,7 +1229,7 @@ onClick={() => {
               copy={t.pricing.copy}
             />
           </div>
-          <div className="mt-12 grid gap-6 md:grid-cols-3">
+          <div className="mt-12 grid gap-6 lg:grid-cols-3">
             {t.pricing.items.map((item) => (
 <div
   key={item.name}
@@ -1272,17 +1272,17 @@ onKeyDown={(e) => {
           <Card
   className={`h-full p-8 ${
     item.highlight
-      ? "border-[#1FE4D6]/30 bg-[#1FE4D6]/[0.10] sm:scale-[1.03]"
+      ? "border-[#1FE4D6]/30 bg-[#1FE4D6]/[0.10]"
       : ""
   }`}
 >
                   <div className="grid h-full grid-rows-[36px_auto_1fr]">
                     <div className="flex items-start justify-between gap-3">
-                     <div className="inline-flex items-center rounded-full bg-[#1FE4D6]/10 px-3 py-1 text-[13px] text-[#1FE4D6]">
+                     <div className="inline-flex items-center whitespace-nowrap rounded-full bg-[#1FE4D6]/10 px-3 py-1 text-[13px] text-[#1FE4D6]">
   {item.name}
 </div>
                     {item.badge ? (
-                      <div className="inline-flex items-center rounded-full bg-[#1FE4D6] px-3 py-1 text-[13px] font-semibold text-black">
+                      <div className="inline-flex items-center whitespace-nowrap rounded-full bg-[#1FE4D6] px-3 py-1 text-[13px] font-semibold text-black">
                         {item.badge}
                       </div>
                     ) : null}
@@ -1293,7 +1293,10 @@ onKeyDown={(e) => {
                         className="text-4xl text-[#1FE4D6]"
                         style={HEADING_STYLE}
                       >
-                        {item.price}
+                        {item.price.split(" / ")[0]}
+                        {item.price.includes(" / ") ? (
+                          <span className="ml-1 text-lg text-[#1FE4D6]/70">/ {item.price.split(" / ")[1]}</span>
+                        ) : null}
                       </div>
                     </div>
 
