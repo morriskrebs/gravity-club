@@ -2,3 +2,6 @@ node_modules/
 dist/
 .claude/
 .DS_Store
+content/kunden_eversports.csv
+content/kunden/
+.ssr
