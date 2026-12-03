@@ -350,7 +350,7 @@ export const CONTENT: Record<Lang, Content> = {
         {
           name: "MEMBERSHIP",
           price: "CHF 109 / month",
-          note: "4 classes per month. Save 19% compared to single credits. Renews automatically and can be cancelled at any time.",
+          note: "Your weekly class for CHF 27.25 instead of CHF 34. 4 classes a month, renews monthly, cancel anytime.",
           badge: "SAVE 19%",
           highlight: true,
           link: EVERSPORTS_MEMBERSHIP,
@@ -648,7 +648,7 @@ Part of every session. Part of the experience.`,
         {
           name: "MEMBERSHIP",
           price: "CHF 109 / Monat",
-          note: "4 Klassen pro Monat. Spare 19% gegenüber Single Credits. Verlängert sich automatisch und ist jederzeit kündbar.",
+          note: "Deine wöchentliche Klasse für CHF 27.25 statt CHF 34. 4 Klassen im Monat, verlängert sich monatlich, jederzeit kündbar.",
           badge: "SPARE 19%",
           highlight: true,
           link: EVERSPORTS_MEMBERSHIP,
