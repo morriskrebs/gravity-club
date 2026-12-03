@@ -361,6 +361,9 @@ function ClassPageView({
   );
 }
 
+// First class at the new studio; the move notice disappears from this date on
+const MOVE_DATE = new Date("2027-01-06T00:00:00+01:00").getTime();
+
 const MAPS_QUERY = "Seryberry Fitness, Wyssgasse 2, 8004 Zürich";
 const MAPS_OPEN_URL = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(MAPS_QUERY)}`;
 const MAPS_EMBED_URL = `https://www.google.com/maps?q=${encodeURIComponent(MAPS_QUERY)}&output=embed`;
@@ -1017,7 +1020,12 @@ export default function GravityClubWebsitePreview({ lang, page }: { lang: Lang; 
         ) : null}
       </header>
 
-      <main className="pt-[72px] sm:pt-[78px]">
+      <main className="pt-[88px] sm:pt-[104px]">
+        {Date.now() < MOVE_DATE ? (
+          <div className="bg-[#1FE4D6] px-4 py-2.5 text-center text-[13px] font-semibold leading-5 text-black sm:px-6">
+            {t.ui.moveNotice}
+          </div>
+        ) : null}
         {page === "home" ? (
         <>
         <section className="relative overflow-hidden">
