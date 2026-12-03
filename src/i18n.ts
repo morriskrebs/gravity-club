@@ -168,7 +168,9 @@ export type Content = {
 };
 
 const EVERSPORTS_SINGLE = "https://www.eversports.ch/sp/gravity-club/product/00dece7f-68ed-49cf-9d1b-2848f71d4b73";
-const EVERSPORTS_CARD = "https://www.eversports.ch/sp/gravity-club/product/9db7c6fa-a65c-4e29-85d4-c54ea23ecb73";
+// TODO: replace with the product links once the 5 Class Pack and the membership exist in Eversports
+const EVERSPORTS_PACK5 = "https://www.eversports.ch/s/gravity-club";
+const EVERSPORTS_MEMBERSHIP = "https://www.eversports.ch/s/gravity-club";
 
 const PRIVACY_EN = `We collect and process personal data only to operate Gravity Club, manage bookings and respond to inquiries.
 
@@ -327,7 +329,7 @@ export const CONTENT: Record<Lang, Content> = {
     pricing: {
       eyebrow: "Pricing",
       title: ["Round Two.", "Pick your pass."],
-      copy: "Start with one class or save CHF 10 with the 3-Class Card.",
+      copy: "Drop in with a single credit, save with the 5 Class Pack or make it your routine with the monthly membership.",
       items: [
         {
           name: "SINGLE CREDIT",
@@ -338,12 +340,20 @@ export const CONTENT: Record<Lang, Content> = {
           link: EVERSPORTS_SINGLE,
         },
         {
-          name: "3-CLASS CARD",
-          price: "CHF 92",
-          note: "3 classes. CHF 92. Save CHF 10 - the easiest way to make Gravity Club your weekly ritual.",
-          badge: "SAVE CHF 10",
+          name: "5 CLASS PACK",
+          price: "CHF 150",
+          note: "5 classes. CHF 150. Save CHF 20 compared to single credits.",
+          badge: "SAVE CHF 20",
+          highlight: false,
+          link: EVERSPORTS_PACK5,
+        },
+        {
+          name: "MEMBERSHIP",
+          price: "CHF 109 / month",
+          note: "4 classes per month. Renews automatically and can be cancelled at any time.",
+          badge: "BEST VALUE",
           highlight: true,
-          link: EVERSPORTS_CARD,
+          link: EVERSPORTS_MEMBERSHIP,
         },
       ],
     },
@@ -447,7 +457,7 @@ Part of every session. Part of the experience.`,
         ],
         bookTitle: "Book Rebounder HIIT",
         bookCopy:
-          "A single credit is CHF 34, the 3-Class Card is CHF 92 (save CHF 10). Cancel for free up to 12 hours before the class starts.",
+          "Single credit CHF 34, 5 Class Pack CHF 150, membership with 4 classes per month CHF 109. Cancel for free up to 12 hours before the class starts.",
         bookCta: "See schedule and book",
         imageAlt: "Man doing resistance band exercises on a rebounder during Rebounder HIIT at Gravity Club Zurich",
         trainer: "Livia",
@@ -479,7 +489,7 @@ Part of every session. Part of the experience.`,
         ],
         bookTitle: "Book Power Jump",
         bookCopy:
-          "A single credit is CHF 34, the 3-Class Card is CHF 92 (save CHF 10). Cancel for free up to 12 hours before the class starts.",
+          "Single credit CHF 34, 5 Class Pack CHF 150, membership with 4 classes per month CHF 109. Cancel for free up to 12 hours before the class starts.",
         bookCta: "See schedule and book",
         imageAlt: "Woman training on a rebounder during Power Jump at Gravity Club Zurich",
         trainer: "Anifa",
@@ -512,7 +522,7 @@ Part of every session. Part of the experience.`,
     schema: {
       gymDescription:
         "Boutique rebounder fitness classes in Zurich. 50-minute sessions with club energy, limited spots and premium experience.",
-      priceRange: "CHF 34 - CHF 92",
+      priceRange: "CHF 34 - CHF 150",
     },
   },
   de: {
@@ -617,7 +627,7 @@ Part of every session. Part of the experience.`,
     pricing: {
       eyebrow: "Preise",
       title: ["Runde zwei.", "Wähle deine Karte."],
-      copy: "Starte mit einer Klasse oder spare CHF 10 mit der 3-Class Card.",
+      copy: "Starte mit einem Single Credit, spare mit dem 5 Class Pack oder mach es zur Routine mit der Monats-Membership.",
       items: [
         {
           name: "SINGLE CREDIT",
@@ -628,12 +638,20 @@ Part of every session. Part of the experience.`,
           link: EVERSPORTS_SINGLE,
         },
         {
-          name: "3-CLASS CARD",
-          price: "CHF 92",
-          note: "3 Klassen. CHF 92. Spare CHF 10 - der einfachste Weg, Gravity Club zu deinem wöchentlichen Ritual zu machen.",
-          badge: "SPARE CHF 10",
+          name: "5 CLASS PACK",
+          price: "CHF 150",
+          note: "5 Klassen. CHF 150. Spare CHF 20 gegenüber Single Credits.",
+          badge: "SPARE CHF 20",
+          highlight: false,
+          link: EVERSPORTS_PACK5,
+        },
+        {
+          name: "MEMBERSHIP",
+          price: "CHF 109 / Monat",
+          note: "4 Klassen pro Monat. Verlängert sich automatisch und ist jederzeit kündbar.",
+          badge: "BESTER PREIS",
           highlight: true,
-          link: EVERSPORTS_CARD,
+          link: EVERSPORTS_MEMBERSHIP,
         },
       ],
     },
@@ -737,7 +755,7 @@ Teil jeder Session. Teil des Erlebnisses.`,
         ],
         bookTitle: "Rebounder HIIT buchen",
         bookCopy:
-          "Ein Single Credit kostet CHF 34, die 3-Class Card CHF 92 (spare CHF 10). Bis 12 Stunden vor Klassenbeginn kostenlos stornierbar.",
+          "Single Credit CHF 34, 5 Class Pack CHF 150, Membership mit 4 Klassen pro Monat CHF 109. Bis 12 Stunden vor Klassenbeginn kostenlos stornierbar.",
         bookCta: "Stundenplan ansehen und buchen",
         imageAlt: "Mann macht Übungen mit Widerstandsbändern auf dem Rebounder beim Rebounder HIIT von Gravity Club Zürich",
         trainer: "Livia",
@@ -769,7 +787,7 @@ Teil jeder Session. Teil des Erlebnisses.`,
         ],
         bookTitle: "Power Jump buchen",
         bookCopy:
-          "Ein Single Credit kostet CHF 34, die 3-Class Card CHF 92 (spare CHF 10). Bis 12 Stunden vor Klassenbeginn kostenlos stornierbar.",
+          "Single Credit CHF 34, 5 Class Pack CHF 150, Membership mit 4 Klassen pro Monat CHF 109. Bis 12 Stunden vor Klassenbeginn kostenlos stornierbar.",
         bookCta: "Stundenplan ansehen und buchen",
         imageAlt: "Frau beim Training auf dem Rebounder beim Power Jump von Gravity Club Zürich",
         trainer: "Anifa",
@@ -802,7 +820,7 @@ Teil jeder Session. Teil des Erlebnisses.`,
     schema: {
       gymDescription:
         "Boutique-Rebounder-Fitness in Zürich. 50-Minuten-Klassen mit Club-Energie, begrenzten Plätzen und Premium-Erlebnis.",
-      priceRange: "CHF 34 - CHF 92",
+      priceRange: "CHF 34 - CHF 150",
     },
   },
 };

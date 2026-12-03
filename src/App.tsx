@@ -1225,7 +1225,7 @@ onClick={() => {
               copy={t.pricing.copy}
             />
           </div>
-          <div className="mt-12 grid gap-6 sm:grid-cols-2">
+          <div className="mt-12 grid gap-6 md:grid-cols-3">
             {t.pricing.items.map((item) => (
 <div
   key={item.name}
