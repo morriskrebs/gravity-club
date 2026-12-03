@@ -306,7 +306,7 @@ export const CONTENT: Record<Lang, Content> = {
           id: "hiit",
           title: "REBOUNDER HIIT",
           time: "50 min",
-          copy: "Your weekly starter with Livia: high-intensity intervals built on simple, playful moves. Full of energy, sweat and fun, on whatever level you are.",
+          copy: "Twice a week with Livia: your midday reset on Wednesday or your evening push on Thursday. High-intensity intervals built on simple, playful moves, full of energy, sweat and fun, on whatever level you are.",
         },
         {
           id: "powerjump",
@@ -439,7 +439,7 @@ Part of every session. Part of the experience.`,
         eyebrow: "Class",
         h1: "Rebounder HIIT in Zurich",
         intro:
-          "Your weekly starter with Livia: high-intensity intervals built on simple, playful moves. Full of energy, sweat and fun, on whatever level you are.",
+          "Twice a week with Livia: your midday reset on Wednesday or your evening push on Thursday. High-intensity intervals built on simple, playful moves, full of energy, sweat and fun, on whatever level you are.",
         expectTitle: "What to expect",
         expect: [
           "50 minutes of high-intensity interval training on a rebounder (fitness trampoline).",
@@ -604,7 +604,7 @@ Part of every session. Part of the experience.`,
           id: "hiit",
           title: "REBOUNDER HIIT",
           time: "50 Min.",
-          copy: "Dein wöchentlicher Start mit Livia: hochintensive Intervalle mit einfachen, spielerischen Bewegungen. Voller Energie, Schweiss und Spass, auf jedem Level.",
+          copy: "Zweimal pro Woche mit Livia: dein Reset am Mittwochmittag oder dein Push am Donnerstagabend. Hochintensive Intervalle mit einfachen, spielerischen Bewegungen, voller Energie, Schweiss und Spass, auf jedem Level.",
         },
         {
           id: "powerjump",
@@ -737,7 +737,7 @@ Teil jeder Session. Teil des Erlebnisses.`,
         eyebrow: "Kurs",
         h1: "Rebounder HIIT in Zürich",
         intro:
-          "Dein wöchentlicher Start mit Livia: hochintensive Intervalle mit einfachen, spielerischen Bewegungen. Voller Energie, Schweiss und Spass, auf jedem Level.",
+          "Zweimal pro Woche mit Livia: dein Reset am Mittwochmittag oder dein Push am Donnerstagabend. Hochintensive Intervalle mit einfachen, spielerischen Bewegungen, voller Energie, Schweiss und Spass, auf jedem Level.",
         expectTitle: "Das erwartet dich",
         expect: [
           "50 Minuten hochintensives Intervalltraining auf dem Rebounder (Fitness-Trampolin).",
