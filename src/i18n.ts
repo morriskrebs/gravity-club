@@ -106,7 +106,7 @@ export type Content = {
     eyebrow: string;
     title: string[];
     copy: string;
-    items: { id: "hiit" | "powerjump"; title: string; time: string; copy: string }[];
+    items: { id: "hiit" | "powerjump"; title: string; time: string; slots: string; copy: string }[];
   };
   booking: {
     eyebrow: string;
@@ -306,12 +306,14 @@ export const CONTENT: Record<Lang, Content> = {
           id: "hiit",
           title: "REBOUNDER HIIT",
           time: "50 min",
+          slots: "WED 12:15 · THU 18:35",
           copy: "Twice a week with Livia: your midday reset on Wednesday or your evening push on Thursday. High-intensity intervals built on simple, playful moves, full of energy, sweat and fun, on whatever level you are.",
         },
         {
           id: "powerjump",
           title: "POWER JUMP",
           time: "50 min",
+          slots: "WED 18:30",
           copy: "Wednesday evenings with Anifa: a full-body workout on the mini trampoline with easy step combinations and great music. Low-impact, cardio-focused and perfect for stress relief.",
         },
       ],
@@ -604,12 +606,14 @@ Part of every session. Part of the experience.`,
           id: "hiit",
           title: "REBOUNDER HIIT",
           time: "50 Min.",
+          slots: "MI 12:15 · DO 18:35",
           copy: "Zweimal pro Woche mit Livia: dein Reset am Mittwochmittag oder dein Push am Donnerstagabend. Hochintensive Intervalle mit einfachen, spielerischen Bewegungen, voller Energie, Schweiss und Spass, auf jedem Level.",
         },
         {
           id: "powerjump",
           title: "POWER JUMP",
           time: "50 Min.",
+          slots: "MI 18:30",
           copy: "Mittwochabends mit Anifa: ein Ganzkörper-Workout auf dem Mini-Trampolin mit einfachen Schrittkombinationen und starker Musik. Gelenkschonend, Cardio-fokussiert und perfekt zum Stressabbau.",
         },
       ],

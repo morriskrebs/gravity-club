@@ -1149,19 +1149,23 @@ onClick={() => {
                 className="block h-full rounded-[28px] cursor-pointer focus:outline-none focus-visible:ring-2 focus-visible:ring-[#1FE4D6] focus-visible:ring-offset-2 focus-visible:ring-offset-[#0A0A0A]"
                 aria-label={`${item.title}: ${t.ui.book}`}
               >
-                <Card className="h-full p-8 transition-[transform,background-color] duration-200 hover:-translate-y-1 hover:bg-[#D9D9D9]/[0.06] active:scale-[0.98] active:bg-[#D9D9D9]/[0.08] cursor-pointer">
-                  <div className="grid h-full grid-rows-[56px_1fr]">
+                <Card className="h-full p-8 transition-[transform,background-color] duration-200 hover:-translate-y-1 hover:bg-[#D9D9D9]/[0.06] active:scale-[0.98] active:bg-[#D9D9D9]/[0.08]">
+                  <div className="grid h-full grid-rows-[36px_auto_1fr]">
                     <div className="flex items-start justify-between gap-3">
-                      <h3 className="min-h-[48px] text-xl leading-tight text-[#D9D9D9]" style={HEADING_STYLE}>
-                        {item.title}
-                      </h3>
-                      <span className="self-start whitespace-nowrap rounded-full bg-white/5 px-3 py-1 text-[13px] text-[#D9D9D9]/55">
+                      <div className="inline-flex items-center rounded-full bg-[#1FE4D6]/10 px-3 py-1 text-[13px] text-[#1FE4D6]">
                         {item.time}
-                      </span>
+                      </div>
+                      <div className="inline-flex items-center whitespace-nowrap rounded-full bg-[#1FE4D6] px-3 py-1 text-[13px] font-semibold text-black">
+                        {item.slots}
+                      </div>
                     </div>
 
-                    <div className="mt-6">
-                      <p className="text-base leading-7 text-[#D9D9D9]/68">
+                    <h3 className="text-3xl text-[#1FE4D6] sm:text-4xl" style={HEADING_STYLE}>
+                      {item.title}
+                    </h3>
+
+                    <div>
+                      <p className="mt-6 text-base leading-7 text-[#D9D9D9]/60">
                         {item.copy}
                       </p>
                       <div className="mt-4 flex items-center gap-5 text-[13px] text-[#D9D9D9]/35">
