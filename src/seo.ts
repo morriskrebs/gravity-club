@@ -25,6 +25,8 @@ function gymNode(lang: Lang) {
     image: OG_IMAGE_URL,
     address: {
       "@type": "PostalAddress",
+      streetAddress: "Wyssgasse 2",
+      postalCode: "8004",
       addressLocality: "Zürich",
       addressRegion: "ZH",
       addressCountry: "CH",

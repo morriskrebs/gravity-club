@@ -361,7 +361,7 @@ function ClassPageView({
   );
 }
 
-const MAPS_QUERY = "Kanzlei Club, Kanzleistrasse 56, 8004 Zürich";
+const MAPS_QUERY = "Seryberry Fitness, Wyssgasse 2, 8004 Zürich";
 const MAPS_OPEN_URL = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(MAPS_QUERY)}`;
 const MAPS_EMBED_URL = `https://www.google.com/maps?q=${encodeURIComponent(MAPS_QUERY)}&output=embed`;
 
@@ -382,7 +382,7 @@ function MapEmbed({ t }: { t: Content }) {
         ) : (
           <div className="flex h-full flex-col items-center justify-center gap-4 px-6 text-center">
             <div className="text-lg text-[#D9D9D9]" style={HEADING_STYLE}>
-              Kanzlei Club · Kanzleistrasse 56 · 8004 Zürich
+              Seryberry Fitness · Wyssgasse 2 · 8004 Zürich
             </div>
             <button
               type="button"
@@ -456,15 +456,7 @@ function LocationPageView({ lang, t, onBook }: { lang: Lang; t: Content; onBook:
         </Card>
       </div>
 
-      <div className="mt-6 grid gap-4 md:grid-cols-2">
-        <img
-          src="/kanzlei-club.jpg"
-          alt={c.exteriorAlt}
-          width={1360}
-          height={907}
-          loading="lazy"
-          className="h-full min-h-[240px] w-full rounded-[28px] object-cover"
-        />
+      <div className="mt-6">
         <MapEmbed t={t} />
       </div>
 
@@ -1329,15 +1321,7 @@ onKeyDown={(e) => {
               </a>
             </div>
           </div>
-          <div className="mx-auto grid max-w-6xl gap-4 px-4 pb-14 sm:px-6 sm:pb-20 md:grid-cols-2 lg:px-10 lg:pb-28">
-            <img
-              src="/kanzlei-club.jpg"
-              alt={t.locationPage.exteriorAlt}
-              width={1360}
-              height={907}
-              loading="lazy"
-              className="h-full min-h-[240px] w-full rounded-[28px] object-cover"
-            />
+          <div className="mx-auto max-w-6xl px-4 pb-14 sm:px-6 sm:pb-20 lg:px-10 lg:pb-28">
             <MapEmbed t={t} />
           </div>
         </section>
