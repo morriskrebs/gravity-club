@@ -1272,7 +1272,7 @@ onKeyDown={(e) => {
           <Card
   className={`h-full p-8 ${
     item.highlight
-      ? "border-[#1FE4D6]/30 bg-[#1FE4D6]/[0.10]"
+      ? "ring-2 ring-inset ring-[#1FE4D6]"
       : ""
   }`}
 >
