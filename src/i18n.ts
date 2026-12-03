@@ -75,7 +75,8 @@ export type Content = {
     mobileBadge: string;
     liveStatusLabel: string;
     live: string;
-    countdownLabel: string;
+    countdownLastKanzlei: string;
+    countdownNewStudio: string;
     countdownUnits: Record<"days" | "hours" | "minutes" | "seconds", string>;
     details: string;
     book: string;
@@ -260,7 +261,8 @@ export const CONTENT: Record<Lang, Content> = {
       mobileBadge: "Zurich · New Studio · Limited Spots",
       liveStatusLabel: "Gravity Club status",
       live: "WE ARE LIVE",
-      countdownLabel: "Round Two countdown · 5 October 2026 · 18:00 Zurich",
+      countdownLastKanzlei: "Last class at Kanzlei Club · 16 December · 18:00",
+      countdownNewStudio: "First class at the new studio · 6 January · 12:15",
       countdownUnits: { days: "days", hours: "hours", minutes: "minutes", seconds: "seconds" },
       details: "Details →",
       book: "Book →",
@@ -561,7 +563,8 @@ Part of every session. Part of the experience.`,
       mobileBadge: "Zürich · Neues Studio · Begrenzte Plätze",
       liveStatusLabel: "Status Gravity Club",
       live: "WIR SIND LIVE",
-      countdownLabel: "Countdown Runde zwei · 5. Oktober 2026 · 18:00 Zürich",
+      countdownLastKanzlei: "Letzte Klasse im Kanzlei Club · 16. Dezember · 18:00",
+      countdownNewStudio: "Erste Klasse im neuen Studio · 6. Januar · 12:15",
       countdownUnits: { days: "Tage", hours: "Stunden", minutes: "Minuten", seconds: "Sekunden" },
       details: "Details →",
       book: "Buchen →",

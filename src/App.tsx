@@ -361,6 +361,18 @@ function ClassPageView({
   );
 }
 
+type CountdownPhase = { target: number; label: "countdownLastKanzlei" | "countdownNewStudio" };
+
+// Hero countdown: last class at Kanzlei Club, then the first class at the new studio, then "live"
+const COUNTDOWN_PHASES: CountdownPhase[] = [
+  { target: new Date("2026-12-16T18:00:00+01:00").getTime(), label: "countdownLastKanzlei" },
+  { target: new Date("2027-01-06T12:15:00+01:00").getTime(), label: "countdownNewStudio" },
+];
+
+function currentCountdownPhase() {
+  return COUNTDOWN_PHASES.find((phase) => Date.now() < phase.target) ?? null;
+}
+
 // First class at the new studio; the move notice disappears from this date on
 const MOVE_DATE = new Date("2027-01-06T00:00:00+01:00").getTime();
 
@@ -511,6 +523,7 @@ export default function GravityClubWebsitePreview({ lang, page }: { lang: Lang; 
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const [timeLeft, setTimeLeft] = useState({ days: "00", hours: "00", minutes: "00", seconds: "00" });
   const [isLive, setIsLive] = useState(() => Date.now() >= new Date("2026-10-05T18:00:00+02:00").getTime());
+  const [countdownPhase, setCountdownPhase] = useState<CountdownPhase | null>(() => currentCountdownPhase());
 
   const sendServerGaEvent = (eventName: string, params?: Record<string, unknown>) => {
     if (typeof window === "undefined") return;
@@ -732,15 +745,14 @@ export default function GravityClubWebsitePreview({ lang, page }: { lang: Lang; 
   }, [trackingConsent]);
 
   useEffect(() => {
-    const target = new Date("2026-10-05T18:00:00+02:00").getTime();
-
     const update = () => {
-      const diffRaw = target - Date.now();
-      const diff = Math.max(0, diffRaw);
-
-      if (diffRaw <= 0) {
+      if (Date.now() >= new Date("2026-10-05T18:00:00+02:00").getTime()) {
         setIsLive(true);
       }
+
+      const phase = currentCountdownPhase();
+      setCountdownPhase(phase);
+      const diff = phase ? Math.max(0, phase.target - Date.now()) : 0;
 
       const days = Math.floor(diff / (1000 * 60 * 60 * 24));
       const hours = Math.floor((diff / (1000 * 60 * 60)) % 24);
@@ -1080,7 +1092,7 @@ export default function GravityClubWebsitePreview({ lang, page }: { lang: Lang; 
               </div>
 
               <div className="mt-8 w-full max-w-xl rounded-[24px] bg-white/[0.04] p-4 sm:mt-8 sm:rounded-[28px] sm:p-5">
-                {isLive ? (
+                {!countdownPhase ? (
                   <div className="text-center">
                     <div className="text-[13px] text-[#D9D9D9]/55">{t.ui.liveStatusLabel}</div>
                     <div className="mt-3 text-2xl text-[#1FE4D6] sm:mt-4 sm:text-3xl" style={HEADING_STYLE}>
@@ -1090,7 +1102,7 @@ export default function GravityClubWebsitePreview({ lang, page }: { lang: Lang; 
                 ) : (
                   <>
                     <div className="text-[13px] text-[#D9D9D9]/55 sm:text-[13px] sm:tracking-[0.24em]">
-                      {t.ui.countdownLabel}
+                      {t.ui[countdownPhase.label]}
                     </div>
                     <div className="mt-3 grid grid-cols-4 gap-2 sm:mt-4 sm:gap-3">
                       {Object.entries(timeLeft).map(([label, value]) => (
