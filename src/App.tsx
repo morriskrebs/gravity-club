@@ -1074,7 +1074,7 @@ export default function GravityClubWebsitePreview({ lang, page }: { lang: Lang; 
   {t.hero.sub.join(" ")}
 </p>
 
-              <p className="mt-4 max-w-xl text-base leading-7 text-[#D9D9D9]/70 sm:mt-5 sm:max-w-2xl sm:text-[18px] sm:leading-8">
+              <p className="mt-4 max-w-xl whitespace-pre-line text-base leading-7 text-[#D9D9D9]/70 sm:mt-5 sm:max-w-2xl sm:text-[18px] sm:leading-8">
                 {t.hero.copy}
               </p>
 
