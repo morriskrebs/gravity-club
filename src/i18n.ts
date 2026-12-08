@@ -192,6 +192,20 @@ const TERMS_EN = `Gravity Club is a boutique fitness experience with limited cap
 
 Bookings are binding. Cancellation is free up to 12 hours before the class starts; the class credit is returned to your account for a future booking and stays valid for the remaining validity period of your pass. Cash refunds are not available. Late cancellations are charged in full. No-shows (not attending a booked class without cancelling) are charged in full.
 
+Passes and membership
+
+The Single Credit is valid for 1 week and the 5 Class Pack for 5 weeks, each from the first booking. Unused classes expire at the end of the validity period.
+
+The membership includes 4 classes per membership month. The month starts on the day you sign up. Unused classes expire at the end of the month and do not roll over.
+
+The fee is charged monthly in advance. The membership renews automatically for one month at a time until cancelled. You can cancel at any time via your Eversports account, effective at the end of the current membership month. Fees already paid are not refunded.
+
+If illness or injury keeps you from training for at least 3 weeks, your membership is paused for that period upon presentation of a medical certificate, for a maximum of 3 months. Please send the certificate to hello@gravityclub-rebound.com.
+
+Passes and memberships are personal and non-transferable.
+
+If Gravity Club cancels a class, the class is credited back to your account.
+
 Customers who join the waitlist confirm that they agree to be booked into the class if a spot becomes available, and that this booking is valid and binding.
 
 Participation is at your own risk. By attending a class, you confirm that you are physically fit, in good health, and able to take part in high-intensity exercise. You agree to follow all instructions given by the coach at all times.
@@ -218,6 +232,20 @@ Sie können jederzeit Auskunft, Berichtigung oder Löschung Ihrer Daten verlange
 const TERMS_DE = `Gravity Club ist ein Boutique-Fitnesserlebnis mit begrenzter Teilnehmerzahl pro Klasse.
 
 Buchungen sind verbindlich. Die Stornierung ist bis 12 Stunden vor Klassenbeginn kostenlos; das Klassen-Guthaben wird Ihrem Konto für eine spätere Buchung gutgeschrieben und bleibt für die restliche Gültigkeitsdauer Ihrer Karte gültig. Eine Barauszahlung ist nicht möglich. Späte Stornierungen werden vollständig verrechnet. Bei Nichterscheinen (No-Show, d. h. Nichtteilnahme an einer gebuchten Klasse ohne Stornierung) wird die Klasse vollständig verrechnet.
+
+Karten und Membership
+
+Der Single Credit ist 1 Woche, das 5 Class Pack 5 Wochen gültig, jeweils ab der ersten Buchung. Nicht genutzte Klassen verfallen nach Ablauf der Gültigkeit.
+
+Die Membership umfasst 4 Klassen pro Membership-Monat. Der Monat beginnt am Tag des Abschlusses. Nicht genutzte Klassen verfallen am Ende des Monats und werden nicht übertragen.
+
+Der Betrag wird monatlich im Voraus belastet. Die Membership verlängert sich automatisch um jeweils einen Monat, bis sie gekündigt wird. Die Kündigung ist jederzeit auf das Ende des laufenden Membership-Monats über Ihr Eversports-Konto möglich. Bereits bezahlte Beträge werden nicht zurückerstattet.
+
+Können Sie wegen Krankheit oder Verletzung mindestens 3 Wochen nicht trainieren, wird die Membership gegen Vorlage eines Arztzeugnisses für diese Dauer pausiert, höchstens für 3 Monate. Das Arztzeugnis senden Sie an hello@gravityclub-rebound.com.
+
+Karten und Membership sind persönlich und nicht übertragbar.
+
+Sagt Gravity Club eine Klasse ab, wird die Klasse Ihrem Guthaben wieder gutgeschrieben.
 
 Kundinnen und Kunden, die sich auf die Warteliste setzen, bestätigen, dass sie damit einverstanden sind, in die Klasse eingebucht zu werden, sobald ein Platz frei wird, und dass diese Buchung gültig und verbindlich ist.
 
