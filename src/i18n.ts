@@ -123,7 +123,7 @@ export type Content = {
     eyebrow: string;
     title: string[];
     copy: string;
-    items: { name: string; price: string; note: string; badge: string | null; highlight: boolean; link: string }[];
+    items: { name: string; price: string; note: string; badge: string | null; highlight: boolean; link: string; availableFrom?: string; soonLabel?: string }[];
   };
   location: { eyebrow: string; title: string[]; cards: string[]; moreInfo: string };
   partners: { eyebrow: string; title: string; copy: string; logoAlt: string; sipAlt: string; bottleAlt: string };
@@ -172,6 +172,9 @@ export type Content = {
 const EVERSPORTS_SINGLE = "https://www.eversports.ch/sp/gravity-club/product/00dece7f-68ed-49cf-9d1b-2848f71d4b73";
 const EVERSPORTS_PACK5 = "https://www.eversports.ch/sp/gravity-club/product/54cd6b88-a531-4e67-bf30-a2b6a93c4f89";
 const EVERSPORTS_MEMBERSHIP = "https://www.eversports.ch/sp/gravity-club/product/cb71b810-39fa-4e6e-a468-a55c9fcc612e";
+// Eversports starts memberships on the purchase date, so online sale opens in January.
+// Enable "Online-Verkauf" for the membership in Eversports on this date.
+const MEMBERSHIP_SALE_START = "2027-01-01T00:00:00+01:00";
 
 const PRIVACY_EN = `We collect and process personal data only to operate Gravity Club, manage bookings and respond to inquiries.
 
@@ -359,6 +362,8 @@ export const CONTENT: Record<Lang, Content> = {
           badge: "BEST VALUE",
           highlight: true,
           link: EVERSPORTS_MEMBERSHIP,
+          availableFrom: MEMBERSHIP_SALE_START,
+          soonLabel: "Available from 1 January 2027",
         },
       ],
     },
@@ -661,6 +666,8 @@ Part of every session. Part of the experience.`,
           badge: "BEST VALUE",
           highlight: true,
           link: EVERSPORTS_MEMBERSHIP,
+          availableFrom: MEMBERSHIP_SALE_START,
+          soonLabel: "Erhältlich ab 1. Januar 2027",
         },
       ],
     },

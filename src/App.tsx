@@ -1254,13 +1254,16 @@ onClick={() => {
             />
           </div>
           <div className="mt-12 grid gap-6 lg:grid-cols-3">
-            {t.pricing.items.map((item) => (
+            {t.pricing.items.map((item) => {
+              const locked = Boolean(item.availableFrom) && Date.now() < Date.parse(item.availableFrom!);
+              return (
 <div
   key={item.name}
-  role="link"
-  tabIndex={0}
-  className="gc-card-hover cursor-pointer"
+  role={locked ? undefined : "link"}
+  tabIndex={locked ? undefined : 0}
+  className={locked ? undefined : "gc-card-hover cursor-pointer"}
   onClick={() => {
+  if (locked) return;
   trackMetaEvent("InitiateCheckout", {
     content_name: `${item.name} Pricing Click`,
       value: Number(item.price.replace(/[^0-9.]/g, "")),
@@ -1276,7 +1279,7 @@ onClick={() => {
   }, 200);
 }}
 onKeyDown={(e) => {
-  if (e.key === "Enter") {
+  if (e.key === "Enter" && !locked) {
     trackMetaEvent("InitiateCheckout", {
       content_name: `${item.name} Pricing Click`,
       value: Number(item.price.replace(/[^0-9.]/g, "")),
@@ -1326,12 +1329,13 @@ onKeyDown={(e) => {
 
                     <p className="mt-6 text-base leading-7 text-[#D9D9D9]/60">{item.note}</p>
                     <div className="mt-4 text-[13px] text-[#D9D9D9]/35">
-                      {t.ui.choose}
+                      {locked ? item.soonLabel : t.ui.choose}
                     </div>
                   </div>
                 </Card>
               </div>
-            ))}
+              );
+            })}
           </div>
         </section>
 
