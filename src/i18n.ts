@@ -406,7 +406,6 @@ export const CONTENT: Record<Lang, Content> = {
       title: ["Wyssgasse 2, Zurich."],
       cards: [
         "Gravity Club takes place at Seryberry Fitness, a boutique studio at Wyssgasse 2 in Zurich's Kreis 4, just a 2-minute walk from the Bezirksgebäude tram stop. The entrance is in the courtyard.",
-        "Classes: Wednesday 12:15 Rebounder HIIT, Wednesday 18:30 Power Jump, Thursday 18:35 Rebounder HIIT.",
         "Every session is built on loud music, a small group and a coach who keeps the energy high from start to finish.",
       ],
       moreInfo: "How to find us →",
@@ -710,7 +709,6 @@ Part of every session. Part of the experience.`,
       title: ["Wyssgasse 2, Zürich."],
       cards: [
         "Gravity Club findet bei Seryberry Fitness statt, einem Boutique-Studio an der Wyssgasse 2 im Zürcher Kreis 4, nur 2 Gehminuten von der Tramhaltestelle Bezirksgebäude. Der Eingang befindet sich im Innenhof.",
-        "Klassen: Mittwoch 12:15 Rebounder HIIT, Mittwoch 18:30 Power Jump, Donnerstag 18:35 Rebounder HIIT.",
         "Jede Session lebt von lauter Musik, einer kleinen Gruppe und einem Coach, der die Energie von Anfang bis Ende hochhält.",
       ],
       moreInfo: "So findest du uns →",
