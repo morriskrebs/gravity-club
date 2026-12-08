@@ -170,9 +170,8 @@ export type Content = {
 };
 
 const EVERSPORTS_SINGLE = "https://www.eversports.ch/sp/gravity-club/product/00dece7f-68ed-49cf-9d1b-2848f71d4b73";
-// TODO: replace with the product links once the 5 Class Pack and the membership exist in Eversports
-const EVERSPORTS_PACK5 = "https://www.eversports.ch/s/gravity-club";
-const EVERSPORTS_MEMBERSHIP = "https://www.eversports.ch/s/gravity-club";
+const EVERSPORTS_PACK5 = "https://www.eversports.ch/sp/gravity-club/product/54cd6b88-a531-4e67-bf30-a2b6a93c4f89";
+const EVERSPORTS_MEMBERSHIP = "https://www.eversports.ch/sp/gravity-club/product/cb71b810-39fa-4e6e-a468-a55c9fcc612e";
 
 const PRIVACY_EN = `We collect and process personal data only to operate Gravity Club, manage bookings and respond to inquiries.
 
