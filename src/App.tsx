@@ -1,4 +1,4 @@
-import React, { useEffect, useRef, useState } from "react";
+import React, { Fragment, useEffect, useRef, useState } from "react";
 import { Menu, X } from "lucide-react";
 import { CONTENT, IMPRINT_TEXT, SITE_URL, pathFor, type Content, type Lang, type PageId } from "./i18n";
 import { canonicalUrl, getPageMeta } from "./seo";
@@ -183,7 +183,17 @@ function LegalModal({
             className="whitespace-pre-wrap text-base leading-7 text-[#D9D9D9]/75"
             style={{ fontFamily: '"Space Grotesk", ui-sans-serif, system-ui, sans-serif' }}
           >
-            {content}
+            {/* Lines starting with "## " are section headings. */}
+            {content.split("\n").map((line, i) => (
+              <Fragment key={i}>
+                {i > 0 ? "\n" : null}
+                {line.startsWith("## ") ? (
+                  <strong className="font-bold text-[#D9D9D9]">{line.slice(3)}</strong>
+                ) : (
+                  line
+                )}
+              </Fragment>
+            ))}
           </pre>
         </div>
       </div>
@@ -1034,9 +1044,13 @@ export default function GravityClubWebsitePreview({ lang, page }: { lang: Lang; 
 
       <main className="pt-[88px] sm:pt-[104px]">
         {Date.now() < MOVE_DATE ? (
-          <div className="bg-[#1FE4D6] px-4 py-2.5 text-center text-[13px] font-semibold leading-5 text-black sm:px-6">
-            {t.ui.moveNotice.map((line) => (
-              <span key={line} className="block">
+          <div className="bg-[#1FE4D6] px-4 py-2.5 text-center text-[13px] font-semibold leading-5 text-black sm:px-6 lg:py-6">
+            {t.ui.moveNotice.map((line, i) => (
+              <span
+                key={line}
+                className={`block ${i === 0 ? "lg:text-[28px] lg:font-bold lg:leading-9" : "lg:mt-1 lg:text-[17px] lg:font-medium lg:leading-6"}`}
+                style={i === 0 ? HEADING_STYLE : undefined}
+              >
                 {line}
               </span>
             ))}

@@ -190,10 +190,10 @@ You can request information, correction or deletion of your data at any time by 
 
 const TERMS_EN = `Gravity Club is a boutique fitness experience with limited capacity per session.
 
+## Booking and cancellation
 Bookings are binding. Cancellation is free up to 12 hours before the class starts; the class credit is returned to your account for a future booking and stays valid for the remaining validity period of your pass. Cash refunds are not available. Late cancellations are charged in full. No-shows (not attending a booked class without cancelling) are charged in full.
 
-Passes and membership
-
+## Passes and membership
 The Single Credit is valid for 1 week and the 5 Class Pack for 5 weeks, each from the first booking. Unused classes expire at the end of the validity period.
 
 The membership includes 4 classes per membership month. The month starts on the day you sign up. Unused classes expire at the end of the month and do not roll over.
@@ -206,13 +206,16 @@ Passes and memberships are personal and non-transferable.
 
 If Gravity Club cancels a class, the class is credited back to your account.
 
+## Waitlist
 Customers who join the waitlist confirm that they agree to be booked into the class if a spot becomes available, and that this booking is valid and binding.
 
+## Health and safety
 Participation is at your own risk. By attending a class, you confirm that you are physically fit, in good health, and able to take part in high-intensity exercise. You agree to follow all instructions given by the coach at all times.
 
 For safety reasons, all rebounders (fitness trampolines) used during classes are designed for a maximum user weight of 140 kg. By participating, you confirm that you do not exceed this limit. Gravity Club reserves the right to refuse or terminate participation at any time if there are reasonable concerns regarding safety, health, or compliance with instructions.
 Participation despite exceeding the stated weight limit, providing false information, or disregarding instructions is strictly at your own risk and releases Gravity Club from any and all liability.
 
+## Liability
 Gravity Club is not liable for injuries, accidents, health issues or loss of personal belongings, except in cases of gross negligence or intent.
 
 By booking a class or joining the waitlist, you acknowledge and accept these terms in full.`;
@@ -231,10 +234,10 @@ Sie können jederzeit Auskunft, Berichtigung oder Löschung Ihrer Daten verlange
 
 const TERMS_DE = `Gravity Club ist ein Boutique-Fitnesserlebnis mit begrenzter Teilnehmerzahl pro Klasse.
 
+## Buchung und Stornierung
 Buchungen sind verbindlich. Die Stornierung ist bis 12 Stunden vor Klassenbeginn kostenlos; das Klassen-Guthaben wird Ihrem Konto für eine spätere Buchung gutgeschrieben und bleibt für die restliche Gültigkeitsdauer Ihrer Karte gültig. Eine Barauszahlung ist nicht möglich. Späte Stornierungen werden vollständig verrechnet. Bei Nichterscheinen (No-Show, d. h. Nichtteilnahme an einer gebuchten Klasse ohne Stornierung) wird die Klasse vollständig verrechnet.
 
-Karten und Membership
-
+## Karten und Membership
 Der Single Credit ist 1 Woche, das 5 Class Pack 5 Wochen gültig, jeweils ab der ersten Buchung. Nicht genutzte Klassen verfallen nach Ablauf der Gültigkeit.
 
 Die Membership umfasst 4 Klassen pro Membership-Monat. Der Monat beginnt am Tag des Abschlusses. Nicht genutzte Klassen verfallen am Ende des Monats und werden nicht übertragen.
@@ -247,13 +250,16 @@ Karten und Membership sind persönlich und nicht übertragbar.
 
 Sagt Gravity Club eine Klasse ab, wird die Klasse Ihrem Guthaben wieder gutgeschrieben.
 
+## Warteliste
 Kundinnen und Kunden, die sich auf die Warteliste setzen, bestätigen, dass sie damit einverstanden sind, in die Klasse eingebucht zu werden, sobald ein Platz frei wird, und dass diese Buchung gültig und verbindlich ist.
 
+## Gesundheit und Sicherheit
 Die Teilnahme erfolgt auf eigene Gefahr. Mit der Teilnahme an einer Klasse bestätigen Sie, dass Sie körperlich fit und gesund sind und an hochintensivem Training teilnehmen können. Sie verpflichten sich, den Anweisungen der Trainerin bzw. des Trainers jederzeit zu folgen.
 
 Aus Sicherheitsgründen sind alle in den Klassen verwendeten Rebounder (Fitness-Trampoline) für ein maximales Benutzergewicht von 140 kg ausgelegt. Mit der Teilnahme bestätigen Sie, dass Sie diese Grenze nicht überschreiten. Gravity Club behält sich das Recht vor, die Teilnahme jederzeit zu verweigern oder zu beenden, wenn begründete Bedenken hinsichtlich Sicherheit, Gesundheit oder der Befolgung von Anweisungen bestehen.
 Die Teilnahme trotz Überschreitung des angegebenen Gewichtslimits, falscher Angaben oder Missachtung von Anweisungen erfolgt ausschliesslich auf eigene Gefahr und entbindet Gravity Club von jeglicher Haftung.
 
+## Haftung
 Gravity Club haftet nicht für Verletzungen, Unfälle, gesundheitliche Probleme oder den Verlust persönlicher Gegenstände, ausser bei grober Fahrlässigkeit oder Vorsatz.
 
 Mit der Buchung einer Klasse oder dem Beitritt zur Warteliste erkennen Sie diese Bedingungen vollständig an.`;
