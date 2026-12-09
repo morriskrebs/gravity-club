@@ -1071,7 +1071,9 @@ export default function GravityClubWebsitePreview({ lang, page }: { lang: Lang; 
   <Lines lines={t.hero.h1} />
 </h1>
               <p className="mt-6 max-w-xl text-[1.5rem] leading-[1.15] text-[#1FE4D6] sm:text-[1.9rem] lg:text-[2.2rem]" style={HEADING_STYLE}>
-  {t.hero.sub.join(" ")}
+  {t.hero.sub.slice(0, 2).join(" ")}
+  {" "}<br />
+  {t.hero.sub.slice(2).join(" ")}
 </p>
 
               <p className="mt-4 max-w-xl whitespace-pre-line text-base leading-7 text-[#D9D9D9]/70 sm:mt-5 sm:max-w-2xl sm:text-[18px] sm:leading-8">
