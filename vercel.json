@@ -3,8 +3,28 @@
   "trailingSlash": false,
   "redirects": [
     {
+      "source": "/standort",
+      "destination": "/de/standort",
+      "permanent": true
+    },
+    {
+      "source": "/kurse/rebounder-hiit",
+      "destination": "/de/kurse/rebounder-hiit",
+      "permanent": true
+    },
+    {
+      "source": "/kurse/power-jump",
+      "destination": "/de/kurse/power-jump",
+      "permanent": true
+    },
+    {
       "source": "/(.*)",
-      "has": [{ "type": "host", "value": "gravityclub-rebound.com" }],
+      "has": [
+        {
+          "type": "host",
+          "value": "gravityclub-rebound.com"
+        }
+      ],
       "destination": "https://www.gravityclub-rebound.com/$1",
       "permanent": true
     }
