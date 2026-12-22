@@ -481,6 +481,23 @@ function LocationPageView({ lang, t, onBook }: { lang: Lang; t: Content; onBook:
         </Card>
       </div>
 
+      <Card className="mt-6 p-6 sm:p-8">
+        <h2 className="text-2xl text-[#D9D9D9]" style={HEADING_STYLE}>
+          {c.entranceTitle}
+        </h2>
+        <ol className="mt-6 grid gap-6 sm:grid-cols-2">
+          {c.entranceSteps.map((step, i) => (
+            <li key={step.image}>
+              <img src={step.image} alt={step.alt} width={900} height={1200} loading="lazy" className="w-full rounded-2xl object-cover" />
+              <p className="mt-3 text-base leading-7 text-[#D9D9D9]/75">
+                <span className="mr-2 text-[#1FE4D6]">{i + 1}.</span>
+                {step.caption}
+              </p>
+            </li>
+          ))}
+        </ol>
+      </Card>
+
       <div className="mt-6">
         <MapEmbed t={t} />
       </div>
@@ -950,19 +967,19 @@ export default function GravityClubWebsitePreview({ lang, page }: { lang: Lang; 
       {legalModal ? <LegalModal title={legalTitle} content={legalContent} closeLabel={t.legal.closeLabel} onClose={() => setLegalModal(null)} /> : null}
 
       <header className="fixed inset-x-0 top-0 z-50 bg-[#0A0A0A]">
-        <div className="mx-auto flex max-w-6xl items-center justify-between px-4 py-3 sm:px-6 lg:px-10">
-          <a href={pathFor(lang, "home")} className="flex items-center" aria-label="Gravity Club">
-  <img src="/logo.png" alt="Gravity Club logo" width={2504} height={1138} className="h-16 sm:h-20 w-auto" />
+        <div className="mx-auto flex max-w-6xl items-center justify-between px-4 py-3 sm:px-6 lg:px-10 min-[1400px]:max-w-7xl">
+          <a href={pathFor(lang, "home")} className="flex shrink-0 items-center" aria-label="Gravity Club">
+  <img src="/logo.png" alt="Gravity Club logo" width={2504} height={1138} className="h-12 w-auto max-w-none min-[400px]:h-16 sm:h-20 min-[900px]:h-14 xl:h-20" />
 </a>
 
-          <nav className="hidden items-center gap-2 md:flex">
+          <nav className="hidden flex-1 items-center justify-evenly gap-0.5 px-3 min-[900px]:flex xl:gap-2">
             {t.nav.map(([id, label]) =>
               page === "home" ? (
                 <button
                   key={id}
                   type="button"
                   onClick={() => scrollToSection(id)}
-                  className="rounded-full px-4 py-2 text-sm text-[#D9D9D9]/72 transition hover:bg-[#1FE4D6]/10 hover:text-[#1FE4D6]"
+                  className="whitespace-nowrap rounded-full px-1.5 py-2 text-[15px] text-[#D9D9D9]/85 xl:px-3 xl:text-base transition hover:bg-[#1FE4D6]/10 hover:text-[#1FE4D6]"
                 >
                   {label}
                 </button>
@@ -970,7 +987,7 @@ export default function GravityClubWebsitePreview({ lang, page }: { lang: Lang; 
                 <a
                   key={id}
                   href={pathFor(lang, "home", `#${id}`)}
-                  className="rounded-full px-4 py-2 text-sm text-[#D9D9D9]/72 transition hover:bg-[#1FE4D6]/10 hover:text-[#1FE4D6]"
+                  className="whitespace-nowrap rounded-full px-1.5 py-2 text-[15px] text-[#D9D9D9]/85 xl:px-3 xl:text-base transition hover:bg-[#1FE4D6]/10 hover:text-[#1FE4D6]"
                 >
                   {label}
                 </a>
@@ -996,7 +1013,7 @@ export default function GravityClubWebsitePreview({ lang, page }: { lang: Lang; 
   goToBooking();
 }, 200);
   }}
-  className="gc-cta-pulse rounded-full bg-[#1FE4D6] px-5 py-2 text-sm font-semibold text-black"
+  className="gc-cta-pulse whitespace-nowrap rounded-full bg-[#1FE4D6] px-5 py-2 text-sm font-semibold text-black"
 >
   {isLive ? t.ui.bookNow : t.ui.secureSpot}
 </button>
@@ -1004,7 +1021,7 @@ export default function GravityClubWebsitePreview({ lang, page }: { lang: Lang; 
 <button
   type="button"
   onClick={() => setMobileMenuOpen((v) => !v)}
-  className="flex h-10 w-10 items-center justify-center rounded-full bg-white/5 md:hidden"
+  className="flex h-10 w-10 items-center justify-center rounded-full bg-white/5 min-[900px]:hidden"
   aria-label={t.ui.toggleMenu}
   aria-expanded={mobileMenuOpen}
   aria-controls="mobile-navigation"
@@ -1015,7 +1032,7 @@ export default function GravityClubWebsitePreview({ lang, page }: { lang: Lang; 
         </div>
 
         {mobileMenuOpen ? (
-          <div id="mobile-navigation" className="bg-[#0A0A0A]/96 px-4 py-4 md:hidden">
+          <div id="mobile-navigation" className="bg-[#0A0A0A]/96 px-4 py-4 min-[900px]:hidden">
             <div className="flex flex-col gap-2">
               {t.nav.map(([id, label]) =>
                 page === "home" ? (
@@ -1042,7 +1059,7 @@ export default function GravityClubWebsitePreview({ lang, page }: { lang: Lang; 
         ) : null}
       </header>
 
-      <main className="pt-[88px] sm:pt-[104px]">
+      <main className="pt-[72px] min-[400px]:pt-[88px] sm:pt-[104px] min-[900px]:pt-[80px] xl:pt-[104px]">
         {Date.now() < MOVE_DATE ? (
           <div className="bg-[#1FE4D6] px-4 py-2.5 text-center text-[13px] font-semibold leading-5 text-black sm:px-6 lg:py-6">
             {t.ui.moveNotice.map((line, i) => (

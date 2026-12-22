@@ -165,6 +165,8 @@ export type Content = {
     ctaButton: string;
     imageAlt: string;
     exteriorAlt: string;
+    entranceTitle: string;
+    entranceSteps: { image: string; caption: string; alt: string }[];
   };
   schema: { gymDescription: string; priceRange: string };
 };
@@ -312,7 +314,7 @@ export const CONTENT: Record<Lang, Content> = {
       mapPrivacy: "The map is loaded from Google Maps. By showing it, data is transmitted to Google.",
       mapOpen: "Open in Google Maps",
       instagram: "Instagram",
-      moveNotice: ["New from 6 January 2027: Seryberry Fitness, Wyssgasse\u00a02.", "Until then, classes take place at Kanzlei Club, Kanzleistrasse 56."],
+      moveNotice: ["New from 6 January 2027: Seryberry Fitness, Wyssgasse\u00a02."],
     },
     hero: {
       h1: ["Rebound.", "Sweat.", "Connect."],
@@ -496,7 +498,6 @@ Part of every session. Part of the experience.`,
           "Beginners are welcome: we provide adjustments for different fitness levels.",
           "Bring workout clothes, water and the right energy. Please arrive 10–15 minutes before the class starts.",
           "All rebounders are designed for a maximum user weight of 140 kg.",
-          "PEAQ hydration is part of every session.",
         ],
         bookTitle: "Book Rebounder HIIT",
         bookCopy:
@@ -528,7 +529,6 @@ Part of every session. Part of the experience.`,
           "Beginners are welcome: we provide adjustments for different fitness levels.",
           "Bring workout clothes, water and the right energy. Please arrive 10–15 minutes before the class starts.",
           "All rebounders are designed for a maximum user weight of 140 kg.",
-          "PEAQ hydration is part of every session.",
         ],
         bookTitle: "Book Power Jump",
         bookCopy:
@@ -554,13 +554,18 @@ Part of every session. Part of the experience.`,
       inside: [
         "Every session is built on loud music, a small group and a coach who keeps the energy high from start to finish.",
         "There are changing rooms on-site, but no showers.",
-        "Bring workout clothes, water and the right energy. PEAQ hydration is part of every session.",
+        "Bring workout clothes, water and the right energy.",
       ],
       ctaTitle: "Ready to join?",
       ctaCopy: "Choose your class, pay online and your spot is yours. Spots per class are limited.",
       ctaButton: "See schedule and book",
       imageAlt: "Gravity Club rebounder class in Zurich",
       exteriorAlt: "Seryberry Fitness studio at Wyssgasse 2 in Zurich",
+      entranceTitle: "Finding the entrance",
+      entranceSteps: [
+        { image: "/eingang-1-durchgang.jpg", caption: "Walk through the passage at Wyssgasse 2 into the courtyard.", alt: "Passage from the street into the courtyard at Wyssgasse 2" },
+        { image: "/eingang-2-tuer.jpg", caption: "The entrance door is behind the wooden fence.", alt: "White entrance door in the courtyard, behind the wooden fence" },
+      ],
     },
     schema: {
       gymDescription:
@@ -615,7 +620,7 @@ Part of every session. Part of the experience.`,
       mapPrivacy: "Die Karte wird von Google Maps geladen. Beim Anzeigen werden Daten an Google übermittelt.",
       mapOpen: "In Google Maps öffnen",
       instagram: "Instagram",
-      moveNotice: ["Neu ab 6. Januar 2027: Seryberry Fitness, Wyssgasse\u00a02.", "Bis dahin finden die Klassen im Kanzlei Club, Kanzleistrasse 56 statt."],
+      moveNotice: ["Neu ab 6. Januar 2027: Seryberry Fitness, Wyssgasse\u00a02."],
     },
     hero: {
       h1: ["Springen.", "Schwitzen.", "Verbinden."],
@@ -799,7 +804,6 @@ Teil jeder Session. Teil des Erlebnisses.`,
           "Anfänger:innen sind willkommen: Wir bieten Anpassungen für verschiedene Fitnesslevel.",
           "Bring Sportkleidung, Wasser und die richtige Energie mit. Bitte komm 10–15 Minuten vor Klassenbeginn.",
           "Alle Rebounder sind für ein maximales Benutzergewicht von 140 kg ausgelegt.",
-          "PEAQ-Hydration ist Teil jeder Session.",
         ],
         bookTitle: "Rebounder HIIT buchen",
         bookCopy:
@@ -831,7 +835,6 @@ Teil jeder Session. Teil des Erlebnisses.`,
           "Anfänger:innen sind willkommen: Wir bieten Anpassungen für verschiedene Fitnesslevel.",
           "Bring Sportkleidung, Wasser und die richtige Energie mit. Bitte komm 10–15 Minuten vor Klassenbeginn.",
           "Alle Rebounder sind für ein maximales Benutzergewicht von 140 kg ausgelegt.",
-          "PEAQ-Hydration ist Teil jeder Session.",
         ],
         bookTitle: "Power Jump buchen",
         bookCopy:
@@ -857,13 +860,18 @@ Teil jeder Session. Teil des Erlebnisses.`,
       inside: [
         "Jede Session lebt von lauter Musik, einer kleinen Gruppe und einem Coach, der die Energie von Anfang bis Ende hochhält.",
         "Vor Ort gibt es Umkleiden, aber keine Duschen.",
-        "Bring Sportkleidung, Wasser und die richtige Energie mit. PEAQ-Hydration ist Teil jeder Session.",
+        "Bring Sportkleidung, Wasser und die richtige Energie mit.",
       ],
       ctaTitle: "Bereit mitzumachen?",
       ctaCopy: "Wähle deine Klasse, bezahle online und dein Platz gehört dir. Die Plätze pro Klasse sind begrenzt.",
       ctaButton: "Stundenplan ansehen und buchen",
       imageAlt: "Gravity-Club-Rebounderklasse in Zürich",
       exteriorAlt: "Das Seryberry-Fitness-Studio an der Wyssgasse 2 in Zürich",
+      entranceTitle: "So findest du den Eingang",
+      entranceSteps: [
+        { image: "/eingang-1-durchgang.jpg", caption: "Geh durch den Durchgang bei Wyssgasse 2 in den Innenhof.", alt: "Durchgang von der Strasse in den Innenhof an der Wyssgasse 2" },
+        { image: "/eingang-2-tuer.jpg", caption: "Die Eingangstüre befindet sich hinter dem Holzzaun.", alt: "Weisse Eingangstüre im Innenhof hinter dem Holzzaun" },
+      ],
     },
     schema: {
       gymDescription:
