@@ -485,7 +485,7 @@ function LocationPageView({ lang, t, onBook }: { lang: Lang; t: Content; onBook:
         <h2 className="text-2xl text-[#D9D9D9]" style={HEADING_STYLE}>
           {c.entranceTitle}
         </h2>
-        <ol className="mt-6 grid gap-6 sm:grid-cols-2">
+        <ol className="mt-6 grid gap-6 sm:grid-cols-3">
           {c.entranceSteps.map((step, i) => (
             <li key={step.image}>
               <img src={step.image} alt={step.alt} width={900} height={1200} loading="lazy" className="w-full rounded-2xl object-cover" />

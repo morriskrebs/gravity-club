@@ -565,6 +565,7 @@ Part of every session. Part of the experience.`,
       entranceSteps: [
         { image: "/eingang-1-durchgang.jpg", caption: "Walk through the passage at Wyssgasse 2 into the courtyard.", alt: "Passage from the street into the courtyard at Wyssgasse 2" },
         { image: "/eingang-2-tuer.jpg", caption: "The entrance door is behind the wooden fence.", alt: "White entrance door in the courtyard, behind the wooden fence" },
+        { image: "/eingang-3-klingel.jpg", caption: "If the door is closed, ring the bell at Sery's Fitnessstudio.", alt: "Doorbell panel with the bell labelled Sery's Fitnessstudio" },
       ],
     },
     schema: {
@@ -871,6 +872,7 @@ Teil jeder Session. Teil des Erlebnisses.`,
       entranceSteps: [
         { image: "/eingang-1-durchgang.jpg", caption: "Geh durch den Durchgang bei Wyssgasse 2 in den Innenhof.", alt: "Durchgang von der Strasse in den Innenhof an der Wyssgasse 2" },
         { image: "/eingang-2-tuer.jpg", caption: "Die Eingangstüre befindet sich hinter dem Holzzaun.", alt: "Weisse Eingangstüre im Innenhof hinter dem Holzzaun" },
+        { image: "/eingang-3-klingel.jpg", caption: "Ist die Türe geschlossen, klingle bei Sery's Fitnessstudio.", alt: "Klingelschild mit der Klingel von Sery's Fitnessstudio" },
       ],
     },
     schema: {
