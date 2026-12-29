@@ -1077,7 +1077,26 @@ export default function GravityClubWebsitePreview({ lang, page }: { lang: Lang; 
         <>
         <section className="relative overflow-hidden">
           <div className="absolute inset-0">
-            <img src="/hero-bg.jpg" alt={t.hero.heroAlt} width={2000} height={1500} fetchPriority="high" className="h-full w-full object-cover object-[50%_40%] opacity-35" />
+            <img src="/hero-poster.jpg" alt={t.hero.heroAlt} width={1920} height={1080} fetchPriority="high" className="h-full w-full object-cover object-[50%_35%] opacity-60" />
+            <video
+              ref={(v) => {
+                // React does not write `muted` into the prerendered HTML, so set it before autoplay
+                if (v) {
+                  v.muted = true;
+                  v.play().catch(() => {});
+                }
+              }}
+              className="absolute inset-0 h-full w-full object-cover object-[50%_35%] opacity-60 motion-reduce:hidden"
+              autoPlay
+              muted
+              loop
+              playsInline
+              preload="metadata"
+              aria-hidden="true"
+            >
+              <source src="/hero-mobile.mp4" type="video/mp4" media="(max-width: 767px)" />
+              <source src="/hero.mp4" type="video/mp4" />
+            </video>
             <div className="absolute inset-0 bg-gradient-to-b from-black/10 via-black/55 to-[#0A0A0A]" />
           </div>
 
